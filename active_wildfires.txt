@@ -133,7 +133,7 @@ Polygon:
 37.84254,-89.58864,255,0,0,89
 37.84293,-89.58930,255,0,0,89
 End:
-; Perimeter: Little Ridge | Fire Name: Little Ridge\nPerimeter Acreage: 1,507 Acres\nContainment: 72% Contained\nSource: NIFC WFIGS current fire perimeters
+; Perimeter: Little Ridge | Fire Name: Little Ridge\nPerimeter Acreage: 1,507 Acres\nContainment: 78% Contained\nSource: NIFC WFIGS current fire perimeters
 Polygon:
 38.32406,-79.79490,255,0,0,89
 38.32133,-79.79095,255,0,0,89
@@ -226,21 +226,12 @@ Icon: 39.52611,-78.31470,0,1,1,"Fire Name: Kessel Lane\nFire Started: 11/9/2026\
 Icon: 45.10906,-100.85499,0,1,1,"Fire Name: Popcorn 26\nFire Started: 11/16/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 37.84800,-89.59381,0,1,1,"Fire Name: IDNR Possom Trot\nFire Started: 11/17/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
 Icon: 43.73540,-88.94426,0,1,1,"Fire Name: Highway 44\nFire Started: 11/19/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
-Icon: 37.96206,-82.56434,0,1,1,"Fire Name: Big Laurel\nFire Started: 11/19/2026\nCurrent Reported Acreage: 25 Acres\nContainment: 90% Contained"
-Icon: 38.31362,-79.79137,0,1,1,"Fire Name: Little Ridge\nFire Started: 11/21/2026\nCurrent Reported Acreage: 1,507 Acres\nContainment: 72% Contained"
+Icon: 38.31362,-79.79137,0,1,1,"Fire Name: Little Ridge\nFire Started: 11/21/2026\nCurrent Reported Acreage: 1,507 Acres\nContainment: 78% Contained"
 Icon: 44.61787,-91.12486,0,1,1,"Fire Name: abc\nFire Started: 11/21/2026\nCurrent Reported Acreage: 40 Acres\nContainment: Not reported"
 Icon: 43.01461,-123.02384,0,1,1,"Fire Name: Upper Days Creek\nFire Started: 11/24/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
 Icon: 42.80529,-122.80351,0,1,1,"Fire Name: Mule Hill\nFire Started: 11/24/2026\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
 Icon: 42.89057,-123.15209,0,1,1,"Fire Name: E Shively\nFire Started: 11/24/2026\nCurrent Reported Acreage: 75 Acres\nContainment: Not reported"
-Icon: 33.87384,-85.56392,0,1,1,"Fire Name: Dugger\nFire Started: 11/24/2026\nCurrent Reported Acreage: 600 Acres\nContainment: 20% Contained"
-Icon: 34.11632,-118.59042,0,1,1,"Fire Name: DEER\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.55788,-117.93402,0,1,1,"Fire Name: LAC-426980\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.93218,-118.22516,0,1,1,"Fire Name: LAC-426983\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 32.73985,-116.94387,0,1,1,"Fire Name: JAMACHA 3\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.93094,-118.34828,0,1,1,"Fire Name: LAC-427024\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.42064,-118.48470,0,1,1,"Fire Name: CINDY\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.69469,-118.13045,0,1,1,"Fire Name: LAC-427045\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.66763,-118.15680,0,1,1,"Fire Name: LAC-427149\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.87384,-85.56392,0,1,1,"Fire Name: Dugger\nFire Started: 11/24/2026\nCurrent Reported Acreage: 564 Acres\nContainment: 50% Contained"
 Icon: 34.57956,-118.10960,0,1,1,"Fire Name: LAC-427299\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 41.63648,-70.51555,0,1,1,"Fire Name: Coast Guard Beach\nFire Started: 11/25/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.10294,-118.71114,0,1,1,"Fire Name: BARRELL\nFire Started: 11/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -273,5 +264,10 @@ Icon: 34.07455,-117.75290,0,1,1,"Fire Name: LAC-430509\nFire Started: 11/28/2026
 Icon: 33.93095,-118.34474,0,1,1,"Fire Name: LAC-430679\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.15383,-117.83875,0,1,1,"Fire Name: LAC-430764\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 45.11188,-90.21852,0,1,1,"Fire Name: Charlie\nFire Started: 11/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.28887,-92.39025,0,1,1,"Fire Name: Grant 500311\nFire Started: 11/28/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 53; available perimeters plotted: 5
+Icon: 34.56928,-118.68761,0,1,1,"Fire Name: LAC-430941\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.17783,-117.75079,0,1,1,"Fire Name: UTL\nFire Started: 11/28/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 34.80285,-118.87761,0,1,1,"Fire Name: MOLINO\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.10387,-118.71121,0,1,1,"Fire Name: LAC-431041\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.13245,-92.53219,0,1,1,"Fire Name: Dallas 313\nFire Started: 11/28/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 34.50295,-118.04504,0,1,1,"Fire Name: NORMA\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 49; available perimeters plotted: 5
