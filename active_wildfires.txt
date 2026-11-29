@@ -221,6 +221,69 @@ Polygon:
 43.01367,-123.04104,255,0,0,89
 43.01364,-123.04111,255,0,0,89
 End:
+; Perimeter: Dugger | Fire Name: Dugger\nPerimeter Acreage: 564 Acres\nContainment: 50% Contained\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+33.87765,-85.56474,255,0,0,89
+33.87762,-85.56552,255,0,0,89
+33.87709,-85.56606,255,0,0,89
+33.87651,-85.56783,255,0,0,89
+33.87691,-85.56838,255,0,0,89
+33.87683,-85.57030,255,0,0,89
+33.87737,-85.57061,255,0,0,89
+33.87709,-85.57106,255,0,0,89
+33.87700,-85.57064,255,0,0,89
+33.87669,-85.57090,255,0,0,89
+33.87674,-85.57153,255,0,0,89
+33.87726,-85.57258,255,0,0,89
+33.87782,-85.57244,255,0,0,89
+33.87811,-85.57346,255,0,0,89
+33.87847,-85.57355,255,0,0,89
+33.87831,-85.57402,255,0,0,89
+33.87944,-85.57455,255,0,0,89
+33.87932,-85.57502,255,0,0,89
+33.88061,-85.57693,255,0,0,89
+33.88069,-85.57824,255,0,0,89
+33.88219,-85.57837,255,0,0,89
+33.88199,-85.58033,255,0,0,89
+33.88224,-85.58077,255,0,0,89
+33.88246,-85.58018,255,0,0,89
+33.88304,-85.58025,255,0,0,89
+33.88407,-85.57739,255,0,0,89
+33.88465,-85.57674,255,0,0,89
+33.88540,-85.57807,255,0,0,89
+33.88614,-85.57835,255,0,0,89
+33.88675,-85.57912,255,0,0,89
+33.88776,-85.57854,255,0,0,89
+33.88851,-85.57736,255,0,0,89
+33.88879,-85.57745,255,0,0,89
+33.88941,-85.57667,255,0,0,89
+33.88941,-85.57594,255,0,0,89
+33.89102,-85.57366,255,0,0,89
+33.89134,-85.57221,255,0,0,89
+33.89075,-85.56946,255,0,0,89
+33.89085,-85.56746,255,0,0,89
+33.89026,-85.56727,255,0,0,89
+33.89007,-85.56649,255,0,0,89
+33.88972,-85.56249,255,0,0,89
+33.88889,-85.56211,255,0,0,89
+33.88867,-85.56164,255,0,0,89
+33.88814,-85.56172,255,0,0,89
+33.88689,-85.56030,255,0,0,89
+33.88585,-85.55963,255,0,0,89
+33.88442,-85.56005,255,0,0,89
+33.88432,-85.55944,255,0,0,89
+33.88325,-85.55794,255,0,0,89
+33.88307,-85.55818,255,0,0,89
+33.88219,-85.55810,255,0,0,89
+33.88062,-85.55882,255,0,0,89
+33.88012,-85.55988,255,0,0,89
+33.87923,-85.56043,255,0,0,89
+33.87935,-85.56127,255,0,0,89
+33.87865,-85.56177,255,0,0,89
+33.87876,-85.56204,255,0,0,89
+33.87812,-85.56214,255,0,0,89
+33.87765,-85.56474,255,0,0,89
+End:
 Icon: 44.33059,-71.03128,0,1,1,"Fire Name: Wild River\nFire Started: 11/1/2026\nCurrent Reported Acreage: 821 Acres\nContainment: 75% Contained"
 Icon: 39.52611,-78.31470,0,1,1,"Fire Name: Kessel Lane\nFire Started: 11/9/2026\nCurrent Reported Acreage: 360 Acres\nContainment: 80% Contained"
 Icon: 45.10906,-100.85499,0,1,1,"Fire Name: Popcorn 26\nFire Started: 11/16/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -229,12 +292,10 @@ Icon: 43.73540,-88.94426,0,1,1,"Fire Name: Highway 44\nFire Started: 11/19/2026\
 Icon: 38.31362,-79.79137,0,1,1,"Fire Name: Little Ridge\nFire Started: 11/21/2026\nCurrent Reported Acreage: 1,507 Acres\nContainment: 78% Contained"
 Icon: 44.61787,-91.12486,0,1,1,"Fire Name: abc\nFire Started: 11/21/2026\nCurrent Reported Acreage: 40 Acres\nContainment: Not reported"
 Icon: 43.01461,-123.02384,0,1,1,"Fire Name: Upper Days Creek\nFire Started: 11/24/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
+Icon: 34.56613,-117.31845,0,1,1,"Fire Name: MTZ/BDC/82A\nFire Started: 11/24/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 42.80529,-122.80351,0,1,1,"Fire Name: Mule Hill\nFire Started: 11/24/2026\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
 Icon: 42.89057,-123.15209,0,1,1,"Fire Name: E Shively\nFire Started: 11/24/2026\nCurrent Reported Acreage: 75 Acres\nContainment: Not reported"
 Icon: 33.87384,-85.56392,0,1,1,"Fire Name: Dugger\nFire Started: 11/24/2026\nCurrent Reported Acreage: 564 Acres\nContainment: 50% Contained"
-Icon: 33.94331,-118.25141,0,1,1,"Fire Name: LAC-427735\nFire Started: 11/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.98764,-118.13741,0,1,1,"Fire Name: LAC-427764\nFire Started: 11/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 41.71519,-70.07809,0,1,1,"Fire Name: Long Pond\nFire Started: 11/26/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.71880,-118.09490,0,1,1,"Fire Name: LAC-428064\nFire Started: 11/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.44439,-117.61354,0,1,1,"Fire Name: PICO\nFire Started: 11/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.94543,-118.36746,0,1,1,"Fire Name: LAC-428100\nFire Started: 11/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -265,7 +326,17 @@ Icon: 34.17783,-117.75079,0,1,1,"Fire Name: UTL\nFire Started: 11/28/2026\nCurre
 Icon: 34.80285,-118.87761,0,1,1,"Fire Name: MOLINO\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.10387,-118.71121,0,1,1,"Fire Name: LAC-431041\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.50295,-118.04504,0,1,1,"Fire Name: NORMA\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 36.32103,-93.80932,0,1,1,"Fire Name: Carroll 251\nFire Started: 11/28/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 34.07199,-117.79121,0,1,1,"Fire Name: LAC-431409\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.26640,-118.64031,0,1,1,"Fire Name: ROCKY\nFire Started: 11/29/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 47; available perimeters plotted: 5
+Icon: 43.11885,-101.03990,0,1,1,"Fire Name: Route 30\nFire Started: 11/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 32.90215,-94.68998,0,1,1,"Fire Name: Morris 0190\nFire Started: 11/29/2026\nCurrent Reported Acreage: 3 Acres\nContainment: 40% Contained"
+Icon: 32.46633,-94.09426,0,1,1,"Fire Name: Harrison 0186\nFire Started: 11/29/2026\nCurrent Reported Acreage: 2 Acres\nContainment: 80% Contained"
+Icon: 32.25879,-94.44008,0,1,1,"Fire Name: Panola 0193\nFire Started: 11/29/2026\nCurrent Reported Acreage: 3 Acres\nContainment: 90% Contained"
+Icon: 33.20593,-93.21884,0,1,1,"Fire Name: Columbia 364\nFire Started: 11/29/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 33.78182,-93.16731,0,1,1,"Fire Name: Nevada 400365\nFire Started: 11/29/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 32.61466,-116.71638,0,1,1,"Fire Name: LUCKY\nFire Started: 11/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 34.45952,-93.78224,0,1,1,"Fire Name: Montgomery 188\nFire Started: 11/29/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 31.99255,-94.43429,0,1,1,"Fire Name: Panola 0195\nFire Started: 11/29/2026\nCurrent Reported Acreage: 2 Acres\nContainment: 0% Contained"
+Icon: 32.94056,-94.70417,0,1,1,"Fire Name: Morris 0200\nFire Started: 11/29/2026\nCurrent Reported Acreage: 1 Acres\nContainment: 0% Contained"
+Icon: 33.07485,-91.77266,0,1,1,"Fire Name: Ashley 100369\nFire Started: 11/29/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 55; available perimeters plotted: 6
