@@ -297,7 +297,6 @@ Icon: 42.80529,-122.80351,0,1,1,"Fire Name: Mule Hill\nFire Started: 11/24/2026\
 Icon: 42.89057,-123.15209,0,1,1,"Fire Name: E Shively\nFire Started: 11/24/2026\nCurrent Reported Acreage: 75 Acres\nContainment: Not reported"
 Icon: 33.87384,-85.56392,0,1,1,"Fire Name: Dugger\nFire Started: 11/24/2026\nCurrent Reported Acreage: 564 Acres\nContainment: 50% Contained"
 Icon: 34.21333,-118.16168,0,1,1,"Fire Name: RISING\nFire Started: 11/26/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.67490,-118.16124,0,1,1,"Fire Name: LAC-428920\nFire Started: 11/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.68207,-118.16718,0,1,1,"Fire Name: LAC-429030\nFire Started: 11/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.90015,-118.18698,0,1,1,"Fire Name: LAC-429037\nFire Started: 11/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.84603,-118.09423,0,1,1,"Fire Name: LAC-429190\nFire Started: 11/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -323,10 +322,9 @@ Icon: 34.50295,-118.04504,0,1,1,"Fire Name: NORMA\nFire Started: 11/28/2026\nCur
 Icon: 34.07199,-117.79121,0,1,1,"Fire Name: LAC-431409\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.26640,-118.64031,0,1,1,"Fire Name: ROCKY\nFire Started: 11/29/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.11885,-101.03990,0,1,1,"Fire Name: Route 30\nFire Started: 11/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.56424,-92.36758,0,1,1,"Fire Name: Saline 500316\nFire Started: 11/29/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 33.87569,-118.10491,0,1,1,"Fire Name: LAC-432046\nFire Started: 11/29/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 47.26416,-113.60715,0,1,1,"Fire Name: Upper Marshall\nFire Started: 11/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 31.24751,-94.30921,0,1,1,"Fire Name: Indian Creek\nFire Started: 11/29/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 31.32029,-94.14731,0,1,1,"Fire Name: Pisgah\nFire Started: 11/29/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
-Icon: 34.79776,-91.44307,0,1,1,"Fire Name: Prairie 372\nFire Started: 11/29/2026\nCurrent Reported Acreage: 4 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 45; available perimeters plotted: 6
+Icon: 33.93080,-118.17815,0,1,1,"Fire Name: LAC-432584\nFire Started: 11/29/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 43; available perimeters plotted: 6
