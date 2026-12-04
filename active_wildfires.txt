@@ -1368,6 +1368,13 @@ Polygon:
 45.61877,-89.52025,255,0,0,89
 45.61877,-89.52027,255,0,0,89
 End:
+; Perimeter: Broken Arrow | Fire Name: Broken Arrow\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+45.33493,-91.06332,255,0,0,89
+45.33502,-91.06288,255,0,0,89
+45.33489,-91.06296,255,0,0,89
+45.33493,-91.06332,255,0,0,89
+End:
 ; Perimeter: Crab | Fire Name: Crab\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
 Polygon:
 46.18891,-89.71878,255,0,0,89
@@ -1654,12 +1661,22 @@ Polygon:
 46.17229,-91.79464,255,0,0,89
 46.17229,-91.79448,255,0,0,89
 End:
+; Perimeter: Delivery | Fire Name: Delivery\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+43.39635,-89.32773,255,0,0,89
+43.39619,-89.32768,255,0,0,89
+43.39618,-89.32786,255,0,0,89
+43.39635,-89.32773,255,0,0,89
+End:
 Icon: 30.03204,-84.40270,0,1,1,"Fire Name: Lake Avenue N 0549\nFire Started: 11/9/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 44.54816,-89.56054,0,1,1,"Fire Name: Dead Coon 1\nFire Started: 11/13/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 44.54813,-89.55715,0,1,1,"Fire Name: Dead Coon 2\nFire Started: 11/13/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.64488,-89.33137,0,1,1,"Fire Name: Barry West\nFire Started: 11/13/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 44.39497,-89.30341,0,1,1,"Fire Name: Not Home\nFire Started: 11/18/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 44.05449,-89.74140,0,1,1,"Fire Name: Baby\nFire Started: 11/17/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.30477,-90.47489,0,1,1,"Fire Name: Echo\nFire Started: 11/18/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 45.85583,-91.47755,0,1,1,"Fire Name: Sand Lake\nFire Started: 11/18/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 45.33496,-91.06324,0,1,1,"Fire Name: Broken Arrow\nFire Started: 11/18/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.86547,-88.34922,0,1,1,"Fire Name: Seidel\nFire Started: 11/17/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.47192,-89.62627,0,1,1,"Fire Name: Angler\nFire Started: 11/19/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 45.76993,-89.20059,0,1,1,"Fire Name: Spruce\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
@@ -1692,15 +1709,12 @@ Icon: 36.50003,-96.27050,0,1,1,"Fire Name: DUCKPOND\nFire Started: 11/25/2026\nC
 Icon: 46.45288,-91.07893,0,1,1,"Fire Name: Pit\nFire Started: 11/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 36.43389,-96.50294,0,1,1,"Fire Name: MITTS\nFire Started: 11/30/2026\nCurrent Reported Acreage: 52 Acres\nContainment: Not reported"
 Icon: 36.70958,-96.75264,0,1,1,"Fire Name: APPERSON\nFire Started: 11/30/2026\nCurrent Reported Acreage: 311 Acres\nContainment: 50% Contained"
-Icon: 47.97890,-98.87084,0,1,1,"Fire Name: Toad\nFire Started: 11/30/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 46.17222,-91.79447,0,1,1,"Fire Name: December\nFire Started: 11/30/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.02217,-88.91059,0,1,1,"Fire Name: Hope Lake Road\nFire Started: 12/1/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
 Icon: 33.92989,-118.36811,0,1,1,"Fire Name: LAC-434991\nFire Started: 12/1/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93377,-118.35261,0,1,1,"Fire Name: LAC-435007\nFire Started: 12/1/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 32.83772,-114.44368,0,1,1,"Fire Name: Gravity\nFire Started: 12/1/2026\nCurrent Reported Acreage: 6 Acres\nContainment: Not reported"
 Icon: 40.46386,-78.01582,0,1,1,"Fire Name: Bear Paw\nFire Started: 12/2/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 40.71852,-77.69729,0,1,1,"Fire Name: Crowfield 1\nFire Started: 12/2/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 40.72034,-77.69801,0,1,1,"Fire Name: Crowfield 2\nFire Started: 12/2/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 48.63140,-112.97501,0,1,1,"Fire Name: BOTTOM\nFire Started: 11/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 48.55945,-113.03724,0,1,1,"Fire Name: WILLOW\nFire Started: 11/29/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 48.54223,-113.02279,0,1,1,"Fire Name: CORONA\nFire Started: 12/1/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -1711,4 +1725,7 @@ Icon: 34.05839,-117.74797,0,1,1,"Fire Name: LAC-437106\nFire Started: 12/2/2026\
 Icon: 43.39622,-89.32770,0,1,1,"Fire Name: Delivery\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 47.97417,-98.89584,0,1,1,"Fire Name: Swaddle 2\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.91140,-118.17051,0,1,1,"Fire Name: LAC-437979\nFire Started: 12/3/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 57; available perimeters plotted: 19
+Icon: 39.55404,-82.25267,0,1,1,"Fire Name: Lost Run\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 39.57081,-82.16667,0,1,1,"Fire Name: Dugan Cementary\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 39.49201,-82.21270,0,1,1,"Fire Name: Monday Crk\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 60; available perimeters plotted: 21
