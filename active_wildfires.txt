@@ -1728,4 +1728,6 @@ Icon: 39.49201,-82.21270,0,1,1,"Fire Name: Monday Crk\nFire Started: 12/3/2026\n
 Icon: 34.67487,-118.16070,0,1,1,"Fire Name: LAC-439041\nFire Started: 12/4/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.97457,-118.01776,0,1,1,"Fire Name: LAC-439203\nFire Started: 12/4/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.95587,-94.79184,0,1,1,"Fire Name: HOLLY CREEK\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 60; available perimeters plotted: 21
+Icon: 33.83150,-118.08455,0,1,1,"Fire Name: LAC-439419\nFire Started: 12/4/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.54270,-118.04965,0,1,1,"Fire Name: LAC-439530\nFire Started: 12/4/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 62; available perimeters plotted: 21
