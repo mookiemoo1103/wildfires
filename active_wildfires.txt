@@ -272,9 +272,6 @@ Icon: 36.43389,-96.50294,0,1,1,"Fire Name: MITTS\nFire Started: 11/30/2026\nCurr
 Icon: 36.70958,-96.75264,0,1,1,"Fire Name: APPERSON\nFire Started: 11/30/2026\nCurrent Reported Acreage: 311 Acres\nContainment: 50% Contained"
 Icon: 46.17222,-91.79447,0,1,1,"Fire Name: December\nFire Started: 12/1/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.01182,-116.56072,0,1,1,"Fire Name: INDIAN\nFire Started: 12/2/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.97096,-116.65847,0,1,1,"Fire Name: MTZ/BDC/85A\nFire Started: 12/2/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.04103,-117.73207,0,1,1,"Fire Name: LAC-437012\nFire Started: 12/2/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.05839,-117.74797,0,1,1,"Fire Name: LAC-437106\nFire Started: 12/2/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.39622,-89.32770,0,1,1,"Fire Name: Delivery\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 47.97417,-98.89584,0,1,1,"Fire Name: Swaddle 2\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.91140,-118.17051,0,1,1,"Fire Name: LAC-437979\nFire Started: 12/3/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -293,5 +290,5 @@ Icon: 34.28855,-118.22593,0,1,1,"Fire Name: LAC-440734\nFire Started: 12/5/2026\
 Icon: 33.98851,-118.35850,0,1,1,"Fire Name: LAC-440878\nFire Started: 12/5/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.69683,-118.11254,0,1,1,"Fire Name: LAC-440952\nFire Started: 12/5/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.69683,-118.11254,0,1,1,"Fire Name: LAC-440985\nFire Started: 12/5/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.75774,-117.09352,0,1,1,"Fire Name: MINTON RD / LA HUERTA RD\nFire Started: 12/5/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 52; available perimeters plotted: 14
+Icon: 34.04775,-117.79592,0,1,1,"Fire Name: MISSION\nFire Started: 12/5/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 49; available perimeters plotted: 14
