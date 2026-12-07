@@ -238,4 +238,10 @@ Icon: 34.02988,-118.75469,0,1,1,"Fire Name: LAC-441549\nFire Started: 12/6/2026\
 Icon: 48.78640,-113.40362,0,1,1,"Fire Name: HESSER\nFire Started: 12/5/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93818,-118.35264,0,1,1,"Fire Name: LAC-441909\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.84030,-114.62117,0,1,1,"Fire Name: MTZ/BDC/94A\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 41; available perimeters plotted: 9
+Icon: 34.55578,-117.93689,0,1,1,"Fire Name: LAC-442201\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.96160,-118.36931,0,1,1,"Fire Name: LAC-442265\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.92860,-118.21689,0,1,1,"Fire Name: LAC-442279\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.67487,-118.16070,0,1,1,"Fire Name: LAC-442314\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.04780,-118.06421,0,1,1,"Fire Name: LAC-442359\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.67488,-118.16563,0,1,1,"Fire Name: LAC-442578\nFire Started: 12/7/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 47; available perimeters plotted: 9
