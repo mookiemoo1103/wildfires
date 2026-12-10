@@ -52,6 +52,15 @@ Polygon:
 45.49675,-87.94992,255,0,0,89
 45.49664,-87.95059,255,0,0,89
 End:
+; Perimeter: Cedar | Fire Name: Cedar\nPerimeter Acreage: 2 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+44.62013,-89.17226,255,0,0,89
+44.62048,-89.17231,255,0,0,89
+44.62083,-89.17180,255,0,0,89
+44.62053,-89.17093,255,0,0,89
+44.61987,-89.17186,255,0,0,89
+44.62013,-89.17226,255,0,0,89
+End:
 ; Perimeter: Chicken | Fire Name: Chicken\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
 Polygon:
 43.92411,-89.58361,255,0,0,89
@@ -59,6 +68,15 @@ Polygon:
 43.92439,-89.58336,255,0,0,89
 43.92405,-89.58339,255,0,0,89
 43.92411,-89.58361,255,0,0,89
+End:
+; Perimeter: Fish Ct | Fire Name: Fish Ct\nPerimeter Acreage: 1 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+43.78700,-89.65933,255,0,0,89
+43.78680,-89.65882,255,0,0,89
+43.78630,-89.65909,255,0,0,89
+43.78653,-89.66024,255,0,0,89
+43.78664,-89.65946,255,0,0,89
+43.78700,-89.65933,255,0,0,89
 End:
 ; Perimeter: Dugger | Fire Name: Dugger\nPerimeter Acreage: 564 Acres\nContainment: 90% Contained\nSource: NIFC WFIGS current fire perimeters
 Polygon:
@@ -138,6 +156,28 @@ Polygon:
 43.42633,-89.29561,255,0,0,89
 43.42610,-89.29597,255,0,0,89
 End:
+; Perimeter: Shine | Fire Name: Shine\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+45.79660,-89.73777,255,0,0,89
+45.79671,-89.73788,255,0,0,89
+45.79665,-89.73768,255,0,0,89
+45.79660,-89.73777,255,0,0,89
+End:
+; Perimeter: Pit | Fire Name: Pit\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+46.45281,-91.07898,255,0,0,89
+46.45330,-91.07896,255,0,0,89
+46.45345,-91.07868,255,0,0,89
+46.45281,-91.07898,255,0,0,89
+End:
+; Perimeter: Pennington | Fire Name: Pennington\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+45.48249,-90.39856,255,0,0,89
+45.48280,-90.39759,255,0,0,89
+45.48236,-90.39821,255,0,0,89
+45.48229,-90.39863,255,0,0,89
+45.48249,-90.39856,255,0,0,89
+End:
 ; Perimeter: Hope Lake Road | Fire Name: Hope Lake Road\nPerimeter Acreage: 2 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
 Polygon:
 43.02366,-88.91068,255,0,0,89
@@ -164,6 +204,8 @@ Polygon:
 End:
 Icon: 44.39497,-89.30341,0,1,1,"Fire Name: Not Home\nFire Started: 11/18/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.18505,-90.45058,0,1,1,"Fire Name: Pageless\nFire Started: 11/18/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 45.85070,-89.15915,0,1,1,"Fire Name: Shining Star\nFire Started: 11/18/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
+Icon: 45.88646,-89.84607,0,1,1,"Fire Name: Pole Shed\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.30773,-88.99434,0,1,1,"Fire Name: Augustyne Springs\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.35328,-88.58082,0,1,1,"Fire Name: Pickerel Lake\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.73540,-88.94426,0,1,1,"Fire Name: Highway 44\nFire Started: 11/19/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
@@ -171,29 +213,26 @@ Icon: 45.49665,-87.95054,0,1,1,"Fire Name: Wolf\nFire Started: 11/19/2026\nCurre
 Icon: 46.17643,-89.78485,0,1,1,"Fire Name: Papoose Landing\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 44.55016,-89.42816,0,1,1,"Fire Name: Glacier\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.61834,-89.52127,0,1,1,"Fire Name: Crescent Lake\nFire Started: 11/19/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
+Icon: 44.62012,-89.17220,0,1,1,"Fire Name: Cedar\nFire Started: 11/19/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
 Icon: 43.85873,-88.91897,0,1,1,"Fire Name: Numbers\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.82735,-89.31526,0,1,1,"Fire Name: Econoline\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.18221,-90.17727,0,1,1,"Fire Name: White Pine\nFire Started: 11/20/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 46.09139,-91.91918,0,1,1,"Fire Name: Ostrom\nFire Started: 11/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 46.07268,-88.97850,0,1,1,"Fire Name: Wishing Well\nFire Started: 11/21/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 44.35814,-89.34091,0,1,1,"Fire Name: Opener\nFire Started: 11/21/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 43.78657,-89.65972,0,1,1,"Fire Name: Fish Ct\nFire Started: 11/20/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 43.92409,-89.58343,0,1,1,"Fire Name: Chicken\nFire Started: 11/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.95529,-89.03174,0,1,1,"Fire Name: Continental\nFire Started: 11/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.42279,-89.29615,0,1,1,"Fire Name: Grape Vine\nFire Started: 11/21/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
 Icon: 43.42612,-89.29603,0,1,1,"Fire Name: Grape Vine 2\nFire Started: 11/21/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 45.79664,-89.73783,0,1,1,"Fire Name: Shine\nFire Started: 11/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 42.89057,-123.15209,0,1,1,"Fire Name: E Shively\nFire Started: 11/24/2026\nCurrent Reported Acreage: 75 Acres\nContainment: Not reported"
 Icon: 33.87707,-85.56771,0,1,1,"Fire Name: Dugger\nFire Started: 11/24/2026\nCurrent Reported Acreage: 567 Acres\nContainment: 90% Contained"
+Icon: 46.45288,-91.07893,0,1,1,"Fire Name: Pit\nFire Started: 11/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 45.48234,-90.39857,0,1,1,"Fire Name: Pennington\nFire Started: 11/30/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.02217,-88.91059,0,1,1,"Fire Name: Hope Lake Road\nFire Started: 12/1/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
 Icon: 43.39622,-89.32770,0,1,1,"Fire Name: Delivery\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 39.57081,-82.16667,0,1,1,"Fire Name: Dugan Cementary\nFire Started: 12/3/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 48.78640,-113.40362,0,1,1,"Fire Name: HESSER\nFire Started: 12/5/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.93818,-118.35264,0,1,1,"Fire Name: LAC-441909\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.84030,-114.62117,0,1,1,"Fire Name: MTZ/BDC/94A\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.55578,-117.93689,0,1,1,"Fire Name: LAC-442201\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.96160,-118.36931,0,1,1,"Fire Name: LAC-442265\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.92860,-118.21689,0,1,1,"Fire Name: LAC-442279\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.67487,-118.16070,0,1,1,"Fire Name: LAC-442314\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.04780,-118.06421,0,1,1,"Fire Name: LAC-442359\nFire Started: 12/6/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.67488,-118.16563,0,1,1,"Fire Name: LAC-442578\nFire Started: 12/7/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.70423,-118.09476,0,1,1,"Fire Name: LAC-442717\nFire Started: 12/7/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.22764,-100.87220,0,1,1,"Fire Name: Menard Trap\nFire Started: 12/7/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
@@ -215,7 +254,19 @@ Icon: 48.54834,-113.17696,0,1,1,"Fire Name: BARBIE\nFire Started: 12/8/2026\nCur
 Icon: 34.03339,-118.18041,0,1,1,"Fire Name: LAC-445104\nFire Started: 12/8/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.03881,-118.02771,0,1,1,"Fire Name: LAC-445176\nFire Started: 12/8/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.69854,-118.13507,0,1,1,"Fire Name: LAC-445332\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 45.30396,-117.17190,0,1,1,"Fire Name: Turner Lane\nFire Started: 12/8/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.05013,-118.00469,0,1,1,"Fire Name: LAC-445751\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-445779\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 56; available perimeters plotted: 12
+Icon: 34.15027,-118.80841,0,1,1,"Fire Name: LAC-445808\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.29522,-118.39971,0,1,1,"Fire Name: ALLEN\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 26.19395,-98.32994,0,1,1,"Fire Name: MA South Conway\nFire Started: 12/9/2026\nCurrent Reported Acreage: 5 Acres\nContainment: Not reported"
+Icon: 36.20906,-96.02906,0,1,1,"Fire Name: TWO PONDS\nFire Started: 12/9/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 48.55723,-113.01279,0,1,1,"Fire Name: EXPRESS\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.01361,-118.06515,0,1,1,"Fire Name: LAC-446332\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.14044,-117.93993,0,1,1,"Fire Name: BIKE\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.15637,-116.80939,0,1,1,"Fire Name: BLACK\nFire Started: 12/8/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 43.14309,-100.89977,0,1,1,"Fire Name: Birch Maple\nFire Started: 12/9/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 34.25140,-118.26931,0,1,1,"Fire Name: LINCOLN\nFire Started: 12/9/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 32.74480,-114.69238,0,1,1,"Fire Name: Araz\nFire Started: 12/9/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 34.00484,-117.89832,0,1,1,"Fire Name: LAC-446714\nFire Started: 12/10/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.95530,-118.36931,0,1,1,"Fire Name: LAC-446742\nFire Started: 12/10/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 67; available perimeters plotted: 17
