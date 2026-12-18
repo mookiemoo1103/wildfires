@@ -68,7 +68,6 @@ Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nC
 Icon: 45.05274,-100.34809,0,1,1,"Fire Name: Field 26\nFire Started: 12/11/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 35.04896,-83.35000,0,1,1,"Fire Name: DANTE\nFire Started: 12/12/2026\nCurrent Reported Acreage: 34 Acres\nContainment: Not reported"
 Icon: 45.46584,-90.96269,0,1,1,"Fire Name: Bush\nFire Started: 12/12/2026\nCurrent Reported Acreage: 5 Acres\nContainment: Not reported"
-Icon: 33.87477,-118.14269,0,1,1,"Fire Name: LAC-453166\nFire Started: 12/14/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 41.08806,-123.69224,0,1,1,"Fire Name: Mckinnon\nFire Started: 12/15/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 44.14764,-89.80722,0,1,1,"Fire Name: Hot Hub\nFire Started: 12/15/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.62492,-106.66234,0,1,1,"Fire Name: Vet\nFire Started: 12/15/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
@@ -88,4 +87,4 @@ Icon: 45.62301,-106.66143,0,1,1,"Fire Name: Pole\nFire Started: 12/16/2026\nCurr
 Icon: 34.70408,-118.11256,0,1,1,"Fire Name: LAC-456059\nFire Started: 12/16/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-456237\nFire Started: 12/16/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.76271,-118.13105,0,1,1,"Fire Name: LAC-456601\nFire Started: 12/17/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 40; available perimeters plotted: 4
+; Active wildfire incidents plotted: 39; available perimeters plotted: 4
