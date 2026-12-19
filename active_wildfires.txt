@@ -7,13 +7,6 @@ Title: Active Wildfires - Last 30 Days (NIFC) with Perimeters
 RefreshSeconds: 300
 Font: 1, 12, 1, "Arial"
 IconFile: 1, 128, 128, 64, 64, "https://raw.githubusercontent.com/mookiemoo1103/wildfires/main/assets/fire_icon.png"
-; Perimeter: Pickerel Lake | Fire Name: Pickerel Lake\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
-Polygon:
-45.35335,-88.58088,255,0,0,89
-45.35342,-88.58066,255,0,0,89
-45.35324,-88.58061,255,0,0,89
-45.35335,-88.58088,255,0,0,89
-End:
 ; Perimeter: CTY D | Fire Name: CTY D\nPerimeter Acreage: 3 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
 Polygon:
 45.80642,-92.61761,255,0,0,89
@@ -80,14 +73,12 @@ Polygon:
 45.46614,-90.96151,255,0,0,89
 45.46582,-90.96203,255,0,0,89
 End:
-Icon: 45.35328,-88.58082,0,1,1,"Fire Name: Pickerel Lake\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.80649,-92.61739,0,1,1,"Fire Name: CTY D\nFire Started: 11/23/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 45.80855,-92.60905,0,1,1,"Fire Name: CTY D 3\nFire Started: 11/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 44.61762,-91.13270,0,1,1,"Fire Name: Opening Day of Gun Deer\nFire Started: 11/21/2026\nCurrent Reported Acreage: 21 Acres\nContainment: Not reported"
 Icon: 45.80773,-92.61477,0,1,1,"Fire Name: CTY D 2\nFire Started: 11/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.21333,-118.16168,0,1,1,"Fire Name: RISING\nFire Started: 11/26/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 30.21701,-84.96484,0,1,1,"Fire Name: South Creek\nFire Started: 11/27/2026\nCurrent Reported Acreage: 77 Acres\nContainment: Not reported"
-Icon: 34.38968,-118.08589,0,1,1,"Fire Name: EH Test\nFire Started: 11/24/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 34.11580,-118.75912,0,1,1,"Fire Name: EH Test\nFire Started: 11/24/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.70943,-90.70255,0,1,1,"Fire Name: Flambeau\nFire Started: 11/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.48234,-90.39857,0,1,1,"Fire Name: Pennington\nFire Started: 11/30/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 41.07389,-123.68751,0,1,1,"Fire Name: Cooke\nFire Started: 12/7/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -123,4 +114,7 @@ Icon: 33.87899,-118.10271,0,1,1,"Fire Name: LAC-458854\nFire Started: 12/18/2026
 Icon: 34.66760,-118.14340,0,1,1,"Fire Name: LAC-459593\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.54273,-117.89693,0,1,1,"Fire Name: LAC-459606\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.05725,-117.80421,0,1,1,"Fire Name: LAC-459667\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 43; available perimeters plotted: 7
+Icon: 35.42376,-92.52227,0,1,1,"Fire Name: Conway 700258\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.55391,-94.50951,0,1,1,"Fire Name: Bowie 0540\nFire Started: 12/19/2026\nCurrent Reported Acreage: 10 Acres\nContainment: 0% Contained"
+Icon: 33.20786,-92.82565,0,1,1,"Fire Name: Union 400374\nFire Started: 12/19/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 44; available perimeters plotted: 6
