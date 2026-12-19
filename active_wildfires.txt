@@ -120,4 +120,7 @@ Icon: 34.67492,-118.15791,0,1,1,"Fire Name: LAC-458445\nFire Started: 12/18/2026
 Icon: 36.73584,-96.20667,0,1,1,"Fire Name: KEYSTONE\nFire Started: 12/18/2026\nCurrent Reported Acreage: 4 Acres\nContainment: Not reported"
 Icon: 43.07809,-89.79993,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.87899,-118.10271,0,1,1,"Fire Name: LAC-458854\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 40; available perimeters plotted: 7
+Icon: 34.66760,-118.14340,0,1,1,"Fire Name: LAC-459593\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.54273,-117.89693,0,1,1,"Fire Name: LAC-459606\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.05725,-117.80421,0,1,1,"Fire Name: LAC-459667\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 43; available perimeters plotted: 7
