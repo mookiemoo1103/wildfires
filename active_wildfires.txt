@@ -80,7 +80,6 @@ Polygon:
 45.46614,-90.96151,255,0,0,89
 45.46582,-90.96203,255,0,0,89
 End:
-Icon: 36.02393,-118.83947,0,1,1,"Fire Name: DIAMOND\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.35328,-88.58082,0,1,1,"Fire Name: Pickerel Lake\nFire Started: 11/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 45.80649,-92.61739,0,1,1,"Fire Name: CTY D\nFire Started: 11/23/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 45.80855,-92.60905,0,1,1,"Fire Name: CTY D 3\nFire Started: 11/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
@@ -121,4 +120,4 @@ Icon: 34.67492,-118.15791,0,1,1,"Fire Name: LAC-458445\nFire Started: 12/18/2026
 Icon: 36.73584,-96.20667,0,1,1,"Fire Name: KEYSTONE\nFire Started: 12/18/2026\nCurrent Reported Acreage: 4 Acres\nContainment: Not reported"
 Icon: 43.07809,-89.79993,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.87899,-118.10271,0,1,1,"Fire Name: LAC-458854\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 41; available perimeters plotted: 7
+; Active wildfire incidents plotted: 40; available perimeters plotted: 7
