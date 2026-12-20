@@ -83,8 +83,6 @@ Icon: 43.14452,-100.89905,0,1,1,"Fire Name: 1080 Slash\nFire Started: 12/16/2026
 Icon: 36.74705,-96.04494,0,1,1,"Fire Name: ROCKHOUSE\nFire Started: 12/15/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
 Icon: 36.72770,-96.01628,0,1,1,"Fire Name: BE\nFire Started: 12/15/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 45.62301,-106.66143,0,1,1,"Fire Name: Pole\nFire Started: 12/16/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.70408,-118.11256,0,1,1,"Fire Name: LAC-456059\nFire Started: 12/16/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-456237\nFire Started: 12/16/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.76271,-118.13105,0,1,1,"Fire Name: LAC-456601\nFire Started: 12/17/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.71855,-118.14833,0,1,1,"Fire Name: LAC-457957\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.56899,-118.11163,0,1,1,"Fire Name: LAC-458146\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -101,4 +99,5 @@ Icon: 33.87899,-118.10271,0,1,1,"Fire Name: LAC-458854\nFire Started: 12/18/2026
 Icon: 34.66760,-118.14340,0,1,1,"Fire Name: LAC-459593\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.54273,-117.89693,0,1,1,"Fire Name: LAC-459606\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.05725,-117.80421,0,1,1,"Fire Name: LAC-459667\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 36; available perimeters plotted: 5
+Icon: 38.91129,-105.37262,0,1,1,"Fire Name: 98\nFire Started: 12/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 35; available perimeters plotted: 5
