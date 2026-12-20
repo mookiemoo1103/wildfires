@@ -53,29 +53,15 @@ Polygon:
 44.61945,-91.13193,255,0,0,89
 44.61928,-91.13015,255,0,0,89
 End:
-; Perimeter: Bush | Fire Name: Bush\nPerimeter Acreage: 5 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
-Polygon:
-45.46582,-90.96203,255,0,0,89
-45.46589,-90.96333,255,0,0,89
-45.46636,-90.96331,255,0,0,89
-45.46716,-90.96226,255,0,0,89
-45.46819,-90.96250,255,0,0,89
-45.46741,-90.96200,255,0,0,89
-45.46718,-90.96124,255,0,0,89
-45.46614,-90.96151,255,0,0,89
-45.46582,-90.96203,255,0,0,89
-End:
 Icon: 45.80649,-92.61739,0,1,1,"Fire Name: CTY D\nFire Started: 11/23/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 45.80855,-92.60905,0,1,1,"Fire Name: CTY D 3\nFire Started: 11/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 44.61762,-91.13270,0,1,1,"Fire Name: Opening Day of Gun Deer\nFire Started: 11/21/2026\nCurrent Reported Acreage: 21 Acres\nContainment: Not reported"
 Icon: 45.80773,-92.61477,0,1,1,"Fire Name: CTY D 2\nFire Started: 11/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 30.21701,-84.96484,0,1,1,"Fire Name: South Creek\nFire Started: 11/27/2026\nCurrent Reported Acreage: 77 Acres\nContainment: Not reported"
 Icon: 34.11580,-118.75912,0,1,1,"Fire Name: EH Test\nFire Started: 11/24/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 45.70943,-90.70255,0,1,1,"Fire Name: Flambeau\nFire Started: 11/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 41.07389,-123.68751,0,1,1,"Fire Name: Cooke\nFire Started: 12/7/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
 Icon: 35.04896,-83.35000,0,1,1,"Fire Name: DANTE\nFire Started: 12/12/2026\nCurrent Reported Acreage: 34 Acres\nContainment: Not reported"
-Icon: 45.46584,-90.96269,0,1,1,"Fire Name: Bush\nFire Started: 12/12/2026\nCurrent Reported Acreage: 5 Acres\nContainment: Not reported"
 Icon: 41.08806,-123.69224,0,1,1,"Fire Name: Mckinnon\nFire Started: 12/15/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 44.14764,-89.80722,0,1,1,"Fire Name: Hot Hub\nFire Started: 12/15/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.11018,-118.90656,0,1,1,"Fire Name: VEDDER\nFire Started: 12/16/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -83,7 +69,6 @@ Icon: 43.14452,-100.89905,0,1,1,"Fire Name: 1080 Slash\nFire Started: 12/16/2026
 Icon: 36.74705,-96.04494,0,1,1,"Fire Name: ROCKHOUSE\nFire Started: 12/15/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
 Icon: 36.72770,-96.01628,0,1,1,"Fire Name: BE\nFire Started: 12/15/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 45.62301,-106.66143,0,1,1,"Fire Name: Pole\nFire Started: 12/16/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.76271,-118.13105,0,1,1,"Fire Name: LAC-456601\nFire Started: 12/17/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.71855,-118.14833,0,1,1,"Fire Name: LAC-457957\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.56899,-118.11163,0,1,1,"Fire Name: LAC-458146\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 35.02528,-96.84667,0,1,1,"Fire Name: CHERRY HILL\nFire Started: 12/16/2026\nCurrent Reported Acreage: 7 Acres\nContainment: Not reported"
@@ -99,4 +84,5 @@ Icon: 33.87899,-118.10271,0,1,1,"Fire Name: LAC-458854\nFire Started: 12/18/2026
 Icon: 34.66760,-118.14340,0,1,1,"Fire Name: LAC-459593\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.54273,-117.89693,0,1,1,"Fire Name: LAC-459606\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.05725,-117.80421,0,1,1,"Fire Name: LAC-459667\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 34; available perimeters plotted: 5
+Icon: 34.06290,-117.79171,0,1,1,"Fire Name: LAC-461063\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 32; available perimeters plotted: 4
