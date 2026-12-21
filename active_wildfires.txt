@@ -14,20 +14,7 @@ Polygon:
 45.80851,-92.60917,255,0,0,89
 45.80848,-92.60852,255,0,0,89
 End:
-; Perimeter: Opening Day of Gun Deer | Fire Name: Opening Day of Gun Deer\nPerimeter Acreage: 21 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
-Polygon:
-44.61928,-91.13015,255,0,0,89
-44.61907,-91.12828,255,0,0,89
-44.61830,-91.12713,255,0,0,89
-44.61757,-91.12908,255,0,0,89
-44.61758,-91.13379,255,0,0,89
-44.61811,-91.13465,255,0,0,89
-44.61844,-91.13349,255,0,0,89
-44.61945,-91.13193,255,0,0,89
-44.61928,-91.13015,255,0,0,89
-End:
 Icon: 45.80855,-92.60905,0,1,1,"Fire Name: CTY D 3\nFire Started: 11/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 44.61762,-91.13270,0,1,1,"Fire Name: Opening Day of Gun Deer\nFire Started: 11/21/2026\nCurrent Reported Acreage: 21 Acres\nContainment: Not reported"
 Icon: 30.21701,-84.96484,0,1,1,"Fire Name: South Creek\nFire Started: 11/27/2026\nCurrent Reported Acreage: 77 Acres\nContainment: Not reported"
 Icon: 34.11580,-118.75912,0,1,1,"Fire Name: EH Test\nFire Started: 11/24/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
@@ -35,7 +22,6 @@ Icon: 35.04896,-83.35000,0,1,1,"Fire Name: DANTE\nFire Started: 12/12/2026\nCurr
 Icon: 44.14764,-89.80722,0,1,1,"Fire Name: Hot Hub\nFire Started: 12/15/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.71855,-118.14833,0,1,1,"Fire Name: LAC-457957\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.56899,-118.11163,0,1,1,"Fire Name: LAC-458146\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.49195,-117.94032,0,1,1,"Fire Name: LAC-457397\nFire Started: 12/17/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.94531,-118.32551,0,1,1,"Fire Name: LAC-458145\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 47.98001,-98.86501,0,1,1,"Fire Name: Flapper 3\nFire Started: 12/17/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 35.02195,-96.70806,0,1,1,"Fire Name: HORSE SHOE\nFire Started: 12/16/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
@@ -48,10 +34,9 @@ Icon: 34.66760,-118.14340,0,1,1,"Fire Name: LAC-459593\nFire Started: 12/19/2026
 Icon: 34.54273,-117.89693,0,1,1,"Fire Name: LAC-459606\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.05725,-117.80421,0,1,1,"Fire Name: LAC-459667\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.06290,-117.79171,0,1,1,"Fire Name: LAC-461063\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.90778,-94.17641,0,1,1,"Fire Name: Sevier 198\nFire Started: 12/20/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 34.68207,-118.16718,0,1,1,"Fire Name: LAC-461384\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 41.72685,-122.47867,0,1,1,"Fire Name: SHASTA\nFire Started: 12/20/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
 Icon: 41.69440,-122.56405,0,1,1,"Fire Name: DELPHIC\nFire Started: 12/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.71386,-92.59497,0,1,1,"Fire Name: Saline 337\nFire Started: 12/20/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 34.53683,-117.28442,0,1,1,"Fire Name: MTZ/BDC/STODDARD WELLS\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 28; available perimeters plotted: 2
+; Active wildfire incidents plotted: 25; available perimeters plotted: 1
