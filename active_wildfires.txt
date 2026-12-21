@@ -7,27 +7,15 @@ Title: Active Wildfires - Last 30 Days (NIFC) with Perimeters
 RefreshSeconds: 300
 Font: 1, 12, 1, "Arial"
 IconFile: 1, 128, 128, 64, 64, "https://raw.githubusercontent.com/mookiemoo1103/wildfires/main/assets/fire_icon.png"
-; Perimeter: CTY D 3 | Fire Name: CTY D 3\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
-Polygon:
-45.80848,-92.60852,255,0,0,89
-45.80835,-92.60868,255,0,0,89
-45.80851,-92.60917,255,0,0,89
-45.80848,-92.60852,255,0,0,89
-End:
-Icon: 45.80855,-92.60905,0,1,1,"Fire Name: CTY D 3\nFire Started: 11/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 30.21701,-84.96484,0,1,1,"Fire Name: South Creek\nFire Started: 11/27/2026\nCurrent Reported Acreage: 77 Acres\nContainment: Not reported"
 Icon: 34.11580,-118.75912,0,1,1,"Fire Name: EH Test\nFire Started: 11/24/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 33.15637,-116.80939,0,1,1,"Fire Name: BLACK\nFire Started: 12/8/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
 Icon: 35.04896,-83.35000,0,1,1,"Fire Name: DANTE\nFire Started: 12/12/2026\nCurrent Reported Acreage: 34 Acres\nContainment: Not reported"
 Icon: 44.44499,-89.61221,0,1,1,"Fire Name: Highway 54\nFire Started: 12/13/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 44.14764,-89.80722,0,1,1,"Fire Name: Hot Hub\nFire Started: 12/15/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 34.56899,-118.11163,0,1,1,"Fire Name: LAC-458146\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.94531,-118.32551,0,1,1,"Fire Name: LAC-458145\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 47.98001,-98.86501,0,1,1,"Fire Name: Flapper 3\nFire Started: 12/17/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 35.02195,-96.70806,0,1,1,"Fire Name: HORSE SHOE\nFire Started: 12/16/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
-Icon: 34.67492,-118.15791,0,1,1,"Fire Name: LAC-458445\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 36.73584,-96.20667,0,1,1,"Fire Name: KEYSTONE\nFire Started: 12/18/2026\nCurrent Reported Acreage: 4 Acres\nContainment: Not reported"
-Icon: 43.07809,-89.79993,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 10 Acres\nContainment: Not reported"
 Icon: 33.87899,-118.10271,0,1,1,"Fire Name: LAC-458854\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.66760,-118.14340,0,1,1,"Fire Name: LAC-459593\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.54273,-117.89693,0,1,1,"Fire Name: LAC-459606\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -39,9 +27,12 @@ Icon: 41.69440,-122.56405,0,1,1,"Fire Name: DELPHIC\nFire Started: 12/20/2026\nC
 Icon: 34.53683,-117.28442,0,1,1,"Fire Name: MTZ/BDC/STODDARD WELLS\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.60174,-118.14286,0,1,1,"Fire Name: LAC-462151\nFire Started: 12/21/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.23908,-96.03730,0,1,1,"Fire Name: COCA COLA\nFire Started: 12/19/2026\nCurrent Reported Acreage: 4 Acres\nContainment: Not reported"
-Icon: 43.76733,-89.20030,0,1,1,"Fire Name: North Shore\nFire Started: 12/14/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 43.76731,-89.20031,0,1,1,"Fire Name: North Shore\nFire Started: 12/14/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.77945,-96.67390,0,1,1,"Fire Name: TRACK\nFire Started: 12/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.60904,-97.46739,0,1,1,"Fire Name: 1600\nFire Started: 12/19/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 36.74637,-96.65126,0,1,1,"Fire Name: SHIDLER LAKE\nFire Started: 12/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 47.97695,-98.86834,0,1,1,"Fire Name: Bubbles\nFire Started: 12/20/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 30; available perimeters plotted: 1
+Icon: 37.63431,-82.72320,0,1,1,"Fire Name: Dwale Grand Avenue\nFire Started: 12/21/2026\nCurrent Reported Acreage: 27 Acres\nContainment: 0% Contained"
+Icon: 35.93837,-88.52996,0,1,1,"Fire Name: 02-108\nFire Started: 12/21/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 34.93829,-88.52884,0,1,1,"Fire Name: 02-109\nFire Started: 12/21/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 28; available perimeters plotted: 0
