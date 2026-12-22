@@ -16,7 +16,6 @@ Icon: 44.44499,-89.61221,0,1,1,"Fire Name: Highway 54\nFire Started: 12/13/2026\
 Icon: 44.14764,-89.80722,0,1,1,"Fire Name: Hot Hub\nFire Started: 12/15/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 35.02195,-96.70806,0,1,1,"Fire Name: HORSE SHOE\nFire Started: 12/16/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
 Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 10 Acres\nContainment: Not reported"
-Icon: 33.87899,-118.10271,0,1,1,"Fire Name: LAC-458854\nFire Started: 12/18/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.66760,-118.14340,0,1,1,"Fire Name: LAC-459593\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.54273,-117.89693,0,1,1,"Fire Name: LAC-459606\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.05725,-117.80421,0,1,1,"Fire Name: LAC-459667\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -32,7 +31,6 @@ Icon: 34.77945,-96.67390,0,1,1,"Fire Name: TRACK\nFire Started: 12/19/2026\nCurr
 Icon: 34.60904,-97.46739,0,1,1,"Fire Name: 1600\nFire Started: 12/19/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 36.74637,-96.65126,0,1,1,"Fire Name: SHIDLER LAKE\nFire Started: 12/19/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 47.97695,-98.86834,0,1,1,"Fire Name: Bubbles\nFire Started: 12/20/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
-Icon: 37.63431,-82.72320,0,1,1,"Fire Name: Dwale Grand Avenue\nFire Started: 12/21/2026\nCurrent Reported Acreage: 27 Acres\nContainment: 0% Contained"
 Icon: 35.93837,-88.52996,0,1,1,"Fire Name: 02-108\nFire Started: 12/21/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.93829,-88.52884,0,1,1,"Fire Name: 02-109\nFire Started: 12/21/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 28; available perimeters plotted: 0
+; Active wildfire incidents plotted: 26; available perimeters plotted: 0
