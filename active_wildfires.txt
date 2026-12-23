@@ -31,6 +31,9 @@ Icon: 45.65577,-100.81675,0,1,1,"Fire Name: TeePee\nFire Started: 12/21/2026\nCu
 Icon: 47.98029,-99.00029,0,1,1,"Fire Name: No Keys\nFire Started: 12/21/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 43.14973,-98.52862,0,1,1,"Fire Name: DG Fire\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.96723,-118.08341,0,1,1,"Fire Name: LAC-463820\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 36.70425,-84.32794,0,1,1,"Fire Name: Ned Ridge Road\nFire Started: 12/22/2026\nCurrent Reported Acreage: 4 Acres\nContainment: 50% Contained"
-Icon: 37.41639,-83.61781,0,1,1,"Fire Name: Highway 1768\nFire Started: 12/22/2026\nCurrent Reported Acreage: 3 Acres\nContainment: 0% Contained"
-; Active wildfire incidents plotted: 26; available perimeters plotted: 0
+Icon: 35.22677,-84.52468,0,1,1,"Fire Name: Chestnut\nFire Started: 12/22/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 34.07791,-117.81411,0,1,1,"Fire Name: LAC-464663\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.66573,-118.13126,0,1,1,"Fire Name: LAC-464717\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 10 Acres\nContainment: 0% Contained"
+Icon: 33.85738,-118.27138,0,1,1,"Fire Name: LAC-464853\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 29; available perimeters plotted: 0
