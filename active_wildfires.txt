@@ -31,11 +31,6 @@ Icon: 45.65577,-100.81675,0,1,1,"Fire Name: TeePee\nFire Started: 12/21/2026\nCu
 Icon: 47.98029,-99.00029,0,1,1,"Fire Name: No Keys\nFire Started: 12/21/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 43.14973,-98.52862,0,1,1,"Fire Name: DG Fire\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.96723,-118.08341,0,1,1,"Fire Name: LAC-463820\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 37.35761,-83.26253,0,1,1,"Fire Name: Truss Joist\nFire Started: 12/22/2026\nCurrent Reported Acreage: 15 Acres\nContainment: 0% Contained"
-Icon: 37.25122,-83.67511,0,1,1,"Fire Name: Brumley Branch\nFire Started: 12/22/2026\nCurrent Reported Acreage: 2 Acres\nContainment: 0% Contained"
-Icon: 33.16219,-95.18946,0,1,1,"Fire Name: Franklin 0579\nFire Started: 12/22/2026\nCurrent Reported Acreage: 48 Acres\nContainment: 80% Contained"
-Icon: 37.76381,-82.98599,0,1,1,"Fire Name: New Paintsville Road\nFire Started: 12/22/2026\nCurrent Reported Acreage: 3 Acres\nContainment: 0% Contained"
-Icon: 36.77580,-85.02773,0,1,1,"Fire Name: Alpha-Pleasant\nFire Started: 12/22/2026\nCurrent Reported Acreage: 8 Acres\nContainment: 90% Contained"
-Icon: 37.14092,-83.96040,0,1,1,"Fire Name: Southern Oaks\nFire Started: 12/22/2026\nCurrent Reported Acreage: 5 Acres\nContainment: 90% Contained"
-Icon: 37.49451,-84.34134,0,1,1,"Fire Name: Clay Lick Branch\nFire Started: 12/22/2026\nCurrent Reported Acreage: 2 Acres\nContainment: 0% Contained"
-; Active wildfire incidents plotted: 31; available perimeters plotted: 0
+Icon: 36.70425,-84.32794,0,1,1,"Fire Name: Ned Ridge Road\nFire Started: 12/22/2026\nCurrent Reported Acreage: 4 Acres\nContainment: 50% Contained"
+Icon: 37.41639,-83.61781,0,1,1,"Fire Name: Highway 1768\nFire Started: 12/22/2026\nCurrent Reported Acreage: 3 Acres\nContainment: 0% Contained"
+; Active wildfire incidents plotted: 26; available perimeters plotted: 0
