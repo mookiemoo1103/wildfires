@@ -7,6 +7,14 @@ Title: Active Wildfires - Last 30 Days (NIFC) with Perimeters
 RefreshSeconds: 300
 Font: 1, 12, 1, "Arial"
 IconFile: 1, 128, 128, 64, 64, "https://raw.githubusercontent.com/mookiemoo1103/wildfires/main/assets/fire_icon.png"
+; Perimeter: 324 white bear | Fire Name: 324 white bear\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+43.53604,-100.74166,255,0,0,89
+43.53591,-100.74130,255,0,0,89
+43.53539,-100.74116,255,0,0,89
+43.53550,-100.74159,255,0,0,89
+43.53604,-100.74166,255,0,0,89
+End:
 Icon: 30.21701,-84.96484,0,1,1,"Fire Name: South Creek\nFire Started: 11/27/2026\nCurrent Reported Acreage: 77 Acres\nContainment: Not reported"
 Icon: 33.15637,-116.80939,0,1,1,"Fire Name: BLACK\nFire Started: 12/8/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
@@ -14,10 +22,7 @@ Icon: 44.44499,-89.61221,0,1,1,"Fire Name: Highway 54\nFire Started: 12/13/2026\
 Icon: 44.14764,-89.80722,0,1,1,"Fire Name: Hot Hub\nFire Started: 12/15/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 35.02195,-96.70806,0,1,1,"Fire Name: HORSE SHOE\nFire Started: 12/16/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
 Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
-Icon: 34.06290,-117.79171,0,1,1,"Fire Name: LAC-461063\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.68207,-118.16718,0,1,1,"Fire Name: LAC-461384\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 41.72685,-122.47867,0,1,1,"Fire Name: SHASTA\nFire Started: 12/20/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
-Icon: 41.69440,-122.56405,0,1,1,"Fire Name: DELPHIC\nFire Started: 12/20/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.53683,-117.28442,0,1,1,"Fire Name: MTZ/BDC/STODDARD WELLS\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.60174,-118.14286,0,1,1,"Fire Name: LAC-462151\nFire Started: 12/21/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.23908,-96.03730,0,1,1,"Fire Name: COCA COLA\nFire Started: 12/19/2026\nCurrent Reported Acreage: 4 Acres\nContainment: Not reported"
@@ -31,15 +36,16 @@ Icon: 45.65577,-100.81675,0,1,1,"Fire Name: TeePee\nFire Started: 12/21/2026\nCu
 Icon: 47.98029,-99.00029,0,1,1,"Fire Name: No Keys\nFire Started: 12/21/2026\nCurrent Reported Acreage: 3 Acres\nContainment: Not reported"
 Icon: 43.14973,-98.52862,0,1,1,"Fire Name: DG Fire\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.96723,-118.08341,0,1,1,"Fire Name: LAC-463820\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 35.22677,-84.52468,0,1,1,"Fire Name: Chestnut\nFire Started: 12/22/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 35.22677,-84.52468,0,1,1,"Fire Name: Chestnut\nFire Started: 12/22/2026\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
 Icon: 34.07791,-117.81411,0,1,1,"Fire Name: LAC-464663\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.66573,-118.13126,0,1,1,"Fire Name: LAC-464717\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 86 Acres\nContainment: 80% Contained"
 Icon: 33.85738,-118.27138,0,1,1,"Fire Name: LAC-464853\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.58258,-118.10291,0,1,1,"Fire Name: LAC-464930\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 37.82213,-82.80842,0,1,1,"Fire Name: William Henry Dixon Boulevard\nFire Started: 12/23/2026\nCurrent Reported Acreage: 2 Acres\nContainment: 30% Contained"
-Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 300 Acres\nContainment: Not reported"
+Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
 Icon: 33.96150,-118.14535,0,1,1,"Fire Name: LAC-465124\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 45.02546,-100.30442,0,1,1,"Fire Name: Mattress 26\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.14133,-100.91428,0,1,1,"Fire Name: patient zero\nFire Started: 12/22/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 35; available perimeters plotted: 0
+Icon: 32.82269,-95.33749,0,1,1,"Fire Name: Wood 0583\nFire Started: 12/23/2026\nCurrent Reported Acreage: 25 Acres\nContainment: 50% Contained"
+Icon: 43.53602,-100.74166,0,1,1,"Fire Name: 324 white bear\nFire Started: 12/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 33; available perimeters plotted: 1
