@@ -34,6 +34,12 @@ Icon: 33.96723,-118.08341,0,1,1,"Fire Name: LAC-463820\nFire Started: 12/22/2026
 Icon: 35.22677,-84.52468,0,1,1,"Fire Name: Chestnut\nFire Started: 12/22/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 34.07791,-117.81411,0,1,1,"Fire Name: LAC-464663\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.66573,-118.13126,0,1,1,"Fire Name: LAC-464717\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 10 Acres\nContainment: 0% Contained"
+Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 86 Acres\nContainment: 80% Contained"
 Icon: 33.85738,-118.27138,0,1,1,"Fire Name: LAC-464853\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 29; available perimeters plotted: 0
+Icon: 34.58258,-118.10291,0,1,1,"Fire Name: LAC-464930\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 37.82213,-82.80842,0,1,1,"Fire Name: William Henry Dixon Boulevard\nFire Started: 12/23/2026\nCurrent Reported Acreage: 2 Acres\nContainment: 30% Contained"
+Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 300 Acres\nContainment: Not reported"
+Icon: 33.96150,-118.14535,0,1,1,"Fire Name: LAC-465124\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 45.02546,-100.30442,0,1,1,"Fire Name: Mattress 26\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 43.14133,-100.91428,0,1,1,"Fire Name: patient zero\nFire Started: 12/22/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 35; available perimeters plotted: 0
