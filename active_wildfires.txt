@@ -60,5 +60,6 @@ Icon: 43.14133,-100.91428,0,1,1,"Fire Name: patient zero\nFire Started: 12/22/20
 Icon: 43.53602,-100.74166,0,1,1,"Fire Name: 324 white bear\nFire Started: 12/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.50442,-116.16683,0,1,1,"Fire Name: MTZ/BDC/631A\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-465858\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 37.10825,-122.04861,0,1,1,"Fire Name: LOMPICO RD  LOMPICO\nFire Started: 12/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 34; available perimeters plotted: 2
+Icon: 34.26773,-118.06932,0,1,1,"Fire Name: LAC-465979\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.93027,-118.22071,0,1,1,"Fire Name: LAC-466203\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 35; available perimeters plotted: 2
