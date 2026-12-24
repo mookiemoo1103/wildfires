@@ -7,6 +7,18 @@ Title: Active Wildfires - Last 30 Days (NIFC) with Perimeters
 RefreshSeconds: 300
 Font: 1, 12, 1, "Arial"
 IconFile: 1, 128, 128, 64, 64, "https://raw.githubusercontent.com/mookiemoo1103/wildfires/main/assets/fire_icon.png"
+; Perimeter: Bush | Fire Name: Bush\nPerimeter Acreage: 5 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+45.46582,-90.96203,255,0,0,89
+45.46589,-90.96333,255,0,0,89
+45.46636,-90.96331,255,0,0,89
+45.46716,-90.96226,255,0,0,89
+45.46819,-90.96250,255,0,0,89
+45.46741,-90.96200,255,0,0,89
+45.46718,-90.96124,255,0,0,89
+45.46614,-90.96151,255,0,0,89
+45.46582,-90.96203,255,0,0,89
+End:
 ; Perimeter: 324 white bear | Fire Name: 324 white bear\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
 Polygon:
 43.53604,-100.74166,255,0,0,89
@@ -19,11 +31,10 @@ Icon: 30.21701,-84.96484,0,1,1,"Fire Name: South Creek\nFire Started: 11/27/2026
 Icon: 33.15637,-116.80939,0,1,1,"Fire Name: BLACK\nFire Started: 12/8/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
 Icon: 44.44499,-89.61221,0,1,1,"Fire Name: Highway 54\nFire Started: 12/13/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 45.46584,-90.96269,0,1,1,"Fire Name: Bush\nFire Started: 12/12/2026\nCurrent Reported Acreage: 5 Acres\nContainment: Not reported"
 Icon: 44.14764,-89.80722,0,1,1,"Fire Name: Hot Hub\nFire Started: 12/15/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 35.02195,-96.70806,0,1,1,"Fire Name: HORSE SHOE\nFire Started: 12/16/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
 Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
-Icon: 41.72685,-122.47867,0,1,1,"Fire Name: SHASTA\nFire Started: 12/20/2026\nCurrent Reported Acreage: 2 Acres\nContainment: Not reported"
-Icon: 34.53683,-117.28442,0,1,1,"Fire Name: MTZ/BDC/STODDARD WELLS\nFire Started: 12/20/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.60174,-118.14286,0,1,1,"Fire Name: LAC-462151\nFire Started: 12/21/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.23908,-96.03730,0,1,1,"Fire Name: COCA COLA\nFire Started: 12/19/2026\nCurrent Reported Acreage: 4 Acres\nContainment: Not reported"
 Icon: 43.76731,-89.20031,0,1,1,"Fire Name: North Shore\nFire Started: 12/14/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
@@ -46,6 +57,8 @@ Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/
 Icon: 33.96150,-118.14535,0,1,1,"Fire Name: LAC-465124\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 45.02546,-100.30442,0,1,1,"Fire Name: Mattress 26\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.14133,-100.91428,0,1,1,"Fire Name: patient zero\nFire Started: 12/22/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 32.82269,-95.33749,0,1,1,"Fire Name: Wood 0583\nFire Started: 12/23/2026\nCurrent Reported Acreage: 25 Acres\nContainment: 50% Contained"
 Icon: 43.53602,-100.74166,0,1,1,"Fire Name: 324 white bear\nFire Started: 12/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 33; available perimeters plotted: 1
+Icon: 33.50442,-116.16683,0,1,1,"Fire Name: MTZ/BDC/631A\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-465858\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 37.10825,-122.04861,0,1,1,"Fire Name: LOMPICO RD  LOMPICO\nFire Started: 12/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 34; available perimeters plotted: 2
