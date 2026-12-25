@@ -28,7 +28,6 @@ Polygon:
 43.53604,-100.74166,255,0,0,89
 End:
 Icon: 30.21701,-84.96484,0,1,1,"Fire Name: South Creek\nFire Started: 11/27/2026\nCurrent Reported Acreage: 77 Acres\nContainment: Not reported"
-Icon: 33.15637,-116.80939,0,1,1,"Fire Name: BLACK\nFire Started: 12/8/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
 Icon: 45.46584,-90.96269,0,1,1,"Fire Name: Bush\nFire Started: 12/12/2026\nCurrent Reported Acreage: 5 Acres\nContainment: Not reported"
 Icon: 35.02195,-96.70806,0,1,1,"Fire Name: HORSE SHOE\nFire Started: 12/16/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
@@ -54,4 +53,5 @@ Icon: 33.50442,-116.16683,0,1,1,"Fire Name: MTZ/BDC/631A\nFire Started: 12/23/20
 Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-465858\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.26773,-118.06932,0,1,1,"Fire Name: LAC-465979\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93027,-118.22071,0,1,1,"Fire Name: LAC-466203\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.13415,-117.95771,0,1,1,"Fire Name: LAC-467241\nFire Started: 12/24/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 ; Active wildfire incidents plotted: 27; available perimeters plotted: 2
