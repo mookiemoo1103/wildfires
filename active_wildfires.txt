@@ -40,7 +40,6 @@ Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCu
 Icon: 35.22677,-84.52468,0,1,1,"Fire Name: Chestnut\nFire Started: 12/22/2026\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
 Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 86 Acres\nContainment: 80% Contained"
 Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
-Icon: 33.96150,-118.14535,0,1,1,"Fire Name: LAC-465124\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 45.02546,-100.30442,0,1,1,"Fire Name: Mattress 26\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.14133,-100.91428,0,1,1,"Fire Name: patient zero\nFire Started: 12/22/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.53602,-100.74166,0,1,1,"Fire Name: 324 white bear\nFire Started: 12/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
@@ -60,4 +59,5 @@ Icon: 33.95361,-118.36951,0,1,1,"Fire Name: LAC-468932\nFire Started: 12/25/2026
 Icon: 33.91461,-118.09920,0,1,1,"Fire Name: LAC-468980\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.95361,-118.36951,0,1,1,"Fire Name: LAC-469075\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93148,-118.36851,0,1,1,"Fire Name: LAC-469078\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 35.18256,-94.23167,0,1,1,"Fire Name: Sebastian 600257\nFire Started: 12/26/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 ; Active wildfire incidents plotted: 26; available perimeters plotted: 3
