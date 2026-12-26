@@ -19,14 +19,6 @@ Polygon:
 45.46614,-90.96151,255,0,0,89
 45.46582,-90.96203,255,0,0,89
 End:
-; Perimeter: 324 white bear | Fire Name: 324 white bear\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
-Polygon:
-43.53604,-100.74166,255,0,0,89
-43.53591,-100.74130,255,0,0,89
-43.53539,-100.74116,255,0,0,89
-43.53550,-100.74159,255,0,0,89
-43.53604,-100.74166,255,0,0,89
-End:
 ; Perimeter: Merry | Fire Name: Merry\nPerimeter Acreage: 0 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
 Polygon:
 43.23906,-101.09683,255,0,0,89
@@ -41,8 +33,6 @@ Icon: 35.22677,-84.52468,0,1,1,"Fire Name: Chestnut\nFire Started: 12/22/2026\nC
 Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 86 Acres\nContainment: 80% Contained"
 Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
 Icon: 45.02546,-100.30442,0,1,1,"Fire Name: Mattress 26\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 43.14133,-100.91428,0,1,1,"Fire Name: patient zero\nFire Started: 12/22/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 43.53602,-100.74166,0,1,1,"Fire Name: 324 white bear\nFire Started: 12/23/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.50442,-116.16683,0,1,1,"Fire Name: MTZ/BDC/631A\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-465858\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.26773,-118.06932,0,1,1,"Fire Name: LAC-465979\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -59,5 +49,11 @@ Icon: 33.95361,-118.36951,0,1,1,"Fire Name: LAC-468932\nFire Started: 12/25/2026
 Icon: 33.91461,-118.09920,0,1,1,"Fire Name: LAC-468980\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.95361,-118.36951,0,1,1,"Fire Name: LAC-469075\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93148,-118.36851,0,1,1,"Fire Name: LAC-469078\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 35.18256,-94.23167,0,1,1,"Fire Name: Sebastian 600257\nFire Started: 12/26/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 26; available perimeters plotted: 3
+Icon: 33.92305,-118.20541,0,1,1,"Fire Name: LAC-469575\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 35.37609,-90.71790,0,1,1,"Fire Name: Cross 100386\nFire Started: 12/26/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 35.81437,-87.91834,0,1,1,"Fire Name: Perry - Crooked Creek Road\nFire Started: 12/26/2026\nCurrent Reported Acreage: 1 Acres\nContainment: 0% Contained"
+Icon: 36.04241,-85.65747,0,1,1,"Fire Name: Putnam - Jack Dobbs Road\nFire Started: 12/26/2026\nCurrent Reported Acreage: 0 Acres\nContainment: 0% Contained"
+Icon: 33.55067,-116.61815,0,1,1,"Fire Name: BURNT VALLEY RD  ANZA\nFire Started: 12/26/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 48.61417,-113.03474,0,1,1,"Fire Name: KIPP\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 44.04697,-103.32318,0,1,1,"Fire Name: Blake\nFire Started: 12/26/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 30; available perimeters plotted: 2
