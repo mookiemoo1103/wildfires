@@ -42,7 +42,8 @@ Icon: 34.63853,-118.17607,0,1,1,"Fire Name: LAC-470157\nFire Started: 12/26/2026
 Icon: 33.96163,-118.36896,0,1,1,"Fire Name: LAC-470312\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.98582,-118.16202,0,1,1,"Fire Name: LAC-470389\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.58764,-117.27865,0,1,1,"Fire Name: MTZ/BDC/82B\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 33.12237,-94.28434,0,1,1,"Fire Name: Cass 0604\nFire Started: 12/27/2026\nCurrent Reported Acreage: 3 Acres\nContainment: 0% Contained"
-Icon: 31.49369,-93.91832,0,1,1,"Fire Name: Sabine 0605\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: 0% Contained"
 Icon: 34.80282,-115.34173,0,1,1,"Fire Name: ESSEX\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 31; available perimeters plotted: 1
+Icon: 33.93022,-118.21363,0,1,1,"Fire Name: LAC-471122\nFire Started: 12/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 34.07115,-118.09065,0,1,1,"Fire Name: LAC-471113\nFire Started: 12/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 37.81326,-83.64862,0,1,1,"Fire Name: CMB - Rush Ridge\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 32; available perimeters plotted: 1
