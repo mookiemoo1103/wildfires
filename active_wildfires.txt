@@ -41,4 +41,8 @@ Icon: 36.55741,-96.09747,0,1,1,"Fire Name: MERRY\nFire Started: 12/25/2026\nCurr
 Icon: 34.63853,-118.17607,0,1,1,"Fire Name: LAC-470157\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.96163,-118.36896,0,1,1,"Fire Name: LAC-470312\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.98582,-118.16202,0,1,1,"Fire Name: LAC-470389\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 27; available perimeters plotted: 1
+Icon: 34.58764,-117.27865,0,1,1,"Fire Name: MTZ/BDC/82B\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 33.12237,-94.28434,0,1,1,"Fire Name: Cass 0604\nFire Started: 12/27/2026\nCurrent Reported Acreage: 3 Acres\nContainment: 0% Contained"
+Icon: 31.49369,-93.91832,0,1,1,"Fire Name: Sabine 0605\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: 0% Contained"
+Icon: 34.80282,-115.34173,0,1,1,"Fire Name: ESSEX\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 31; available perimeters plotted: 1
