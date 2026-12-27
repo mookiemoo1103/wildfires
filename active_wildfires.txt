@@ -32,7 +32,6 @@ Icon: 33.91461,-118.09920,0,1,1,"Fire Name: LAC-468980\nFire Started: 12/25/2026
 Icon: 33.95361,-118.36951,0,1,1,"Fire Name: LAC-469075\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93148,-118.36851,0,1,1,"Fire Name: LAC-469078\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.92305,-118.20541,0,1,1,"Fire Name: LAC-469575\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 35.37609,-90.71790,0,1,1,"Fire Name: Cross 100386\nFire Started: 12/26/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 48.61417,-113.03474,0,1,1,"Fire Name: KIPP\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.82763,-118.07439,0,1,1,"Fire Name: LAC-469903\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.10959,-117.98212,0,1,1,"Fire Name: LAC-469940\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -42,4 +41,4 @@ Icon: 36.55741,-96.09747,0,1,1,"Fire Name: MERRY\nFire Started: 12/25/2026\nCurr
 Icon: 34.63853,-118.17607,0,1,1,"Fire Name: LAC-470157\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.96163,-118.36896,0,1,1,"Fire Name: LAC-470312\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.98582,-118.16202,0,1,1,"Fire Name: LAC-470389\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 28; available perimeters plotted: 1
+; Active wildfire incidents plotted: 27; available perimeters plotted: 1
