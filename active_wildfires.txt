@@ -19,9 +19,6 @@ Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCu
 Icon: 35.22677,-84.52468,0,1,1,"Fire Name: Chestnut\nFire Started: 12/22/2026\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
 Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 86 Acres\nContainment: 80% Contained"
 Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
-Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-465858\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.26773,-118.06932,0,1,1,"Fire Name: LAC-465979\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.93027,-118.22071,0,1,1,"Fire Name: LAC-466203\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.13415,-117.95771,0,1,1,"Fire Name: LAC-467241\nFire Started: 12/24/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93101,-118.32653,0,1,1,"Fire Name: LAC-467311\nFire Started: 12/24/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.57972,-117.96954,0,1,1,"Fire Name: LAC-467322\nFire Started: 12/24/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -39,10 +36,10 @@ Icon: 35.37609,-90.71790,0,1,1,"Fire Name: Cross 100386\nFire Started: 12/26/202
 Icon: 48.61417,-113.03474,0,1,1,"Fire Name: KIPP\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.82763,-118.07439,0,1,1,"Fire Name: LAC-469903\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.10959,-117.98212,0,1,1,"Fire Name: LAC-469940\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 31.20164,-94.20101,0,1,1,"Fire Name: Cove\nFire Started: 12/26/2026\nCurrent Reported Acreage: 75 Acres\nContainment: Not reported"
-Icon: 32.18107,-96.55281,0,1,1,"Fire Name: 1126\nFire Started: 12/26/2026\nCurrent Reported Acreage: 100 Acres\nContainment: 0% Contained"
 Icon: 44.77624,-101.87679,0,1,1,"Fire Name: Red Scaffold Creek\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.36445,-96.24779,0,1,1,"Fire Name: WILD HORSE CREEK\nFire Started: 12/21/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 36.55741,-96.09747,0,1,1,"Fire Name: MERRY\nFire Started: 12/25/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
 Icon: 34.63853,-118.17607,0,1,1,"Fire Name: LAC-470157\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 31; available perimeters plotted: 1
+Icon: 33.96163,-118.36896,0,1,1,"Fire Name: LAC-470312\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.98582,-118.16202,0,1,1,"Fire Name: LAC-470389\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 28; available perimeters plotted: 1
