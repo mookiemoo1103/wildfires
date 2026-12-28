@@ -16,10 +16,8 @@ Polygon:
 End:
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
 Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
-Icon: 35.22677,-84.52468,0,1,1,"Fire Name: Chestnut\nFire Started: 12/22/2026\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
 Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 86 Acres\nContainment: 80% Contained"
 Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
-Icon: 33.99425,-118.35533,0,1,1,"Fire Name: LAC-468325\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.23922,-101.09704,0,1,1,"Fire Name: Merry\nFire Started: 12/25/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 43.24129,-101.09903,0,1,1,"Fire Name: Christmas\nFire Started: 12/25/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.95361,-118.36951,0,1,1,"Fire Name: LAC-468932\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -47,4 +45,12 @@ Icon: 34.71843,-118.26335,0,1,1,"Fire Name: LAC-471633\nFire Started: 12/27/2026
 Icon: 33.91084,-118.16890,0,1,1,"Fire Name: LAC-471628\nFire Started: 12/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.02338,-117.96092,0,1,1,"Fire Name: LAC-471672\nFire Started: 12/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.93067,-118.17684,0,1,1,"Fire Name: LAC-471701\nFire Started: 12/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 33; available perimeters plotted: 1
+Icon: 34.71880,-118.09490,0,1,1,"Fire Name: LAC-472140\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.93319,-118.35261,0,1,1,"Fire Name: LAC-472195\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.91639,-118.37031,0,1,1,"Fire Name: LAC-472286\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 47.97834,-98.85557,0,1,1,"Fire Name: Clear water\nFire Started: 12/26/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 47.98888,-98.90775,0,1,1,"Fire Name: Two step\nFire Started: 12/26/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 42.11726,-123.48351,0,1,1,"Fire Name: French Peak\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+Icon: 33.01591,-94.68306,0,1,1,"Fire Name: Morris 0624\nFire Started: 12/28/2026\nCurrent Reported Acreage: 1 Acres\nContainment: 20% Contained"
+Icon: 33.81537,-118.18464,0,1,1,"Fire Name: LAC-472699\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 39; available perimeters plotted: 1
