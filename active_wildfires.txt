@@ -12,10 +12,6 @@ Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCu
 Icon: 43.14973,-98.52862,0,1,1,"Fire Name: DG Fire\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 86 Acres\nContainment: 80% Contained"
 Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
-Icon: 33.95361,-118.36951,0,1,1,"Fire Name: LAC-468932\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.91461,-118.09920,0,1,1,"Fire Name: LAC-468980\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.95361,-118.36951,0,1,1,"Fire Name: LAC-469075\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 33.93148,-118.36851,0,1,1,"Fire Name: LAC-469078\nFire Started: 12/25/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.92305,-118.20541,0,1,1,"Fire Name: LAC-469575\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 48.61417,-113.03474,0,1,1,"Fire Name: KIPP\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.82763,-118.07439,0,1,1,"Fire Name: LAC-469903\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -46,4 +42,4 @@ Icon: 42.11726,-123.48351,0,1,1,"Fire Name: French Peak\nFire Started: 12/28/202
 Icon: 33.81537,-118.18464,0,1,1,"Fire Name: LAC-472699\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.18179,-108.82504,0,1,1,"Fire Name: Aldo\nFire Started: 12/28/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 19.69017,-156.01685,0,1,1,"Fire Name: HULIKOA\nFire Started: 12/28/2026\nCurrent Reported Acreage: 50 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 39; available perimeters plotted: 0
+; Active wildfire incidents plotted: 35; available perimeters plotted: 0
