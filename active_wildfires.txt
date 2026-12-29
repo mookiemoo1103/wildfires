@@ -7,11 +7,33 @@ Title: Active Wildfires - Last 30 Days (NIFC) with Perimeters
 RefreshSeconds: 300
 Font: 1, 12, 1, "Arial"
 IconFile: 1, 128, 128, 64, 64, "https://raw.githubusercontent.com/mookiemoo1103/wildfires/main/assets/fire_icon.png"
+; Perimeter: Red Scaffold Creek | Fire Name: Red Scaffold Creek\nPerimeter Acreage: 28 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+44.77159,-101.86312,255,0,0,89
+44.77310,-101.86847,255,0,0,89
+44.77648,-101.87759,255,0,0,89
+44.77618,-101.87440,255,0,0,89
+44.77567,-101.87190,255,0,0,89
+44.77522,-101.87111,255,0,0,89
+44.77513,-101.86969,255,0,0,89
+44.77409,-101.86675,255,0,0,89
+44.77379,-101.86656,255,0,0,89
+44.77368,-101.86705,255,0,0,89
+44.77315,-101.86723,255,0,0,89
+44.77159,-101.86312,255,0,0,89
+44.77159,-101.86311,255,0,0,89
+44.77159,-101.86312,255,0,0,89
+44.77159,-101.86311,255,0,0,89
+44.77159,-101.86311,255,0,0,89
+44.77158,-101.86311,255,0,0,89
+44.77158,-101.86311,255,0,0,89
+44.77159,-101.86311,255,0,0,89
+44.77158,-101.86311,255,0,0,89
+End:
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
 Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
 Icon: 43.14973,-98.52862,0,1,1,"Fire Name: DG Fire\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.92264,-83.17987,0,1,1,"Fire Name: Highway 522 #2\nFire Started: 12/22/2026\nCurrent Reported Acreage: 86 Acres\nContainment: 80% Contained"
-Icon: 36.01883,-82.77817,0,1,1,"Fire Name: Greene Mountain\nFire Started: 12/23/2026\nCurrent Reported Acreage: 30 Acres\nContainment: Not reported"
 Icon: 33.92305,-118.20541,0,1,1,"Fire Name: LAC-469575\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 48.61417,-113.03474,0,1,1,"Fire Name: KIPP\nFire Started: 12/22/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.82763,-118.07439,0,1,1,"Fire Name: LAC-469903\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -41,5 +63,9 @@ Icon: 47.98888,-98.90775,0,1,1,"Fire Name: Two Step\nFire Started: 12/26/2026\nC
 Icon: 42.11726,-123.48351,0,1,1,"Fire Name: French Peak\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.81537,-118.18464,0,1,1,"Fire Name: LAC-472699\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.18179,-108.82504,0,1,1,"Fire Name: Aldo\nFire Started: 12/28/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 19.69017,-156.01685,0,1,1,"Fire Name: HULIKOA\nFire Started: 12/28/2026\nCurrent Reported Acreage: 50 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 35; available perimeters plotted: 0
+Icon: 35.34206,-95.89126,0,1,1,"Fire Name: SPRING HOLLOW\nFire Started: 12/28/2026\nCurrent Reported Acreage: 384 Acres\nContainment: 60% Contained"
+Icon: 35.36508,-96.50484,0,1,1,"Fire Name: BIGHEAD\nFire Started: 12/28/2026\nCurrent Reported Acreage: 9 Acres\nContainment: Not reported"
+Icon: 43.66467,-121.56081,0,1,1,"Fire Name: 0966 SIXTH STREET\nFire Started: 12/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+Icon: 33.29280,-92.66154,0,1,1,"Fire Name: Union 380\nFire Started: 12/29/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 48.02132,-98.87274,0,1,1,"Fire Name: Three Leg\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 38; available perimeters plotted: 1
