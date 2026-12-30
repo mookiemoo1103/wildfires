@@ -63,4 +63,5 @@ Icon: 48.02132,-98.87274,0,1,1,"Fire Name: Three Leg\nFire Started: 12/27/2026\n
 Icon: 36.78157,-96.70739,0,1,1,"Fire Name: CAPTURE\nFire Started: 12/28/2026\nCurrent Reported Acreage: 115 Acres\nContainment: Not reported"
 Icon: 30.05039,-85.03884,0,1,1,"Fire Name: Wright\nFire Started: 12/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 19.71167,-156.00835,0,1,1,"Fire Name: Kona Fire\nFire Started: 12/28/2026\nCurrent Reported Acreage: 450 Acres\nContainment: 0% Contained"
-; Active wildfire incidents plotted: 33; available perimeters plotted: 1
+Icon: 34.71880,-118.09490,0,1,1,"Fire Name: LAC-475138\nFire Started: 12/30/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 34; available perimeters plotted: 1
