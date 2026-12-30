@@ -30,6 +30,37 @@ Polygon:
 44.77159,-101.86311,255,0,0,89
 44.77158,-101.86311,255,0,0,89
 End:
+; Perimeter: CAPTURE | Fire Name: CAPTURE\nPerimeter Acreage: 115 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
+Polygon:
+36.78199,-96.70612,255,0,0,89
+36.77966,-96.70372,255,0,0,89
+36.77786,-96.70370,255,0,0,89
+36.77667,-96.70219,255,0,0,89
+36.77546,-96.70195,255,0,0,89
+36.77561,-96.70162,255,0,0,89
+36.77395,-96.70172,255,0,0,89
+36.77282,-96.70042,255,0,0,89
+36.77173,-96.69985,255,0,0,89
+36.77143,-96.69916,255,0,0,89
+36.77002,-96.69942,255,0,0,89
+36.76747,-96.69865,255,0,0,89
+36.76804,-96.70050,255,0,0,89
+36.76943,-96.70176,255,0,0,89
+36.77210,-96.70266,255,0,0,89
+36.77234,-96.70319,255,0,0,89
+36.77419,-96.70430,255,0,0,89
+36.77461,-96.70476,255,0,0,89
+36.77463,-96.70529,255,0,0,89
+36.77551,-96.70582,255,0,0,89
+36.77717,-96.70608,255,0,0,89
+36.77771,-96.70581,255,0,0,89
+36.77802,-96.70649,255,0,0,89
+36.77836,-96.70632,255,0,0,89
+36.77864,-96.70690,255,0,0,89
+36.78000,-96.70743,255,0,0,89
+36.78200,-96.70747,255,0,0,89
+36.78199,-96.70612,255,0,0,89
+End:
 Icon: 32.87114,-114.45529,0,1,1,"Fire Name: Marsh 2\nFire Started: 12/11/2026\nCurrent Reported Acreage: 908 Acres\nContainment: 85% Contained"
 Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
 Icon: 43.14973,-98.52862,0,1,1,"Fire Name: DG Fire\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -39,8 +70,6 @@ Icon: 44.77624,-101.87679,0,1,1,"Fire Name: Red Scaffold Creek\nFire Started: 12
 Icon: 36.55741,-96.09747,0,1,1,"Fire Name: MERRY\nFire Started: 12/25/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
 Icon: 34.58764,-117.27865,0,1,1,"Fire Name: MTZ/BDC/82B\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.80282,-115.34173,0,1,1,"Fire Name: ESSEX\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 33.93022,-118.21363,0,1,1,"Fire Name: LAC-471122\nFire Started: 12/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.07115,-118.09065,0,1,1,"Fire Name: LAC-471113\nFire Started: 12/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 37.81326,-83.64862,0,1,1,"Fire Name: CMB - Rush Ridge\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 46.25419,-100.94365,0,1,1,"Fire Name: HWY 6 MM26\nFire Started: 12/24/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.56323,-118.16570,0,1,1,"Fire Name: LAC-471611\nFire Started: 12/27/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
@@ -57,11 +86,14 @@ Icon: 42.11726,-123.48351,0,1,1,"Fire Name: French Peak\nFire Started: 12/28/202
 Icon: 33.81537,-118.18464,0,1,1,"Fire Name: LAC-472699\nFire Started: 12/28/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.18179,-108.82504,0,1,1,"Fire Name: Aldo\nFire Started: 12/28/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 35.34206,-95.89126,0,1,1,"Fire Name: SPRING HOLLOW\nFire Started: 12/28/2026\nCurrent Reported Acreage: 384 Acres\nContainment: 60% Contained"
-Icon: 35.36508,-96.50484,0,1,1,"Fire Name: BIGHEAD\nFire Started: 12/28/2026\nCurrent Reported Acreage: 9 Acres\nContainment: Not reported"
 Icon: 43.66467,-121.56081,0,1,1,"Fire Name: 0966 SIXTH STREET\nFire Started: 12/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 48.02132,-98.87274,0,1,1,"Fire Name: Three Leg\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 36.78157,-96.70739,0,1,1,"Fire Name: CAPTURE\nFire Started: 12/28/2026\nCurrent Reported Acreage: 115 Acres\nContainment: Not reported"
 Icon: 30.05039,-85.03884,0,1,1,"Fire Name: Wright\nFire Started: 12/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 19.71167,-156.00835,0,1,1,"Fire Name: Kona Fire\nFire Started: 12/28/2026\nCurrent Reported Acreage: 450 Acres\nContainment: 0% Contained"
 Icon: 34.71880,-118.09490,0,1,1,"Fire Name: LAC-475138\nFire Started: 12/30/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 34; available perimeters plotted: 1
+Icon: 34.31727,-93.17120,0,1,1,"Fire Name: Hot Spring 340\nFire Started: 12/30/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 33.91717,-94.00355,0,1,1,"Fire Name: Howard 199\nFire Started: 12/30/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 34.59299,-93.13485,0,1,1,"Fire Name: Garland 341\nFire Started: 12/30/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 32.56114,-95.00132,0,1,1,"Fire Name: Upshur 0655\nFire Started: 12/30/2026\nCurrent Reported Acreage: 0 Acres\nContainment: 0% Contained"
+; Active wildfire incidents plotted: 35; available perimeters plotted: 2
