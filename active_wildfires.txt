@@ -62,7 +62,6 @@ Polygon:
 36.78199,-96.70612,255,0,0,89
 End:
 Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
-Icon: 43.14973,-98.52862,0,1,1,"Fire Name: DG Fire\nFire Started: 12/19/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 33.50442,-116.16683,0,1,1,"Fire Name: MTZ/BDC/631A\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 44.77624,-101.87679,0,1,1,"Fire Name: Red Scaffold Creek\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.55741,-96.09747,0,1,1,"Fire Name: MERRY\nFire Started: 12/25/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
@@ -79,8 +78,5 @@ Icon: 34.64595,-118.11222,0,1,1,"Fire Name: LAC-475711\nFire Started: 12/30/2026
 Icon: 34.63110,-118.15301,0,1,1,"Fire Name: LAC-476626\nFire Started: 12/31/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.31468,-100.87926,0,1,1,"Fire Name: Iron Road\nFire Started: 12/31/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.90166,-118.18631,0,1,1,"Fire Name: LAC-476886\nFire Started: 12/31/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 34.71670,-92.44192,0,1,1,"Fire Name: Pulaski 264\nFire Started: 12/31/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
-Icon: 33.16811,-91.81509,0,1,1,"Fire Name: Ashley 389\nFire Started: 12/31/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
-Icon: 31.72245,-95.02435,0,1,1,"Fire Name: Cherokee 0676\nFire Started: 12/31/2026\nCurrent Reported Acreage: 2 Acres\nContainment: 0% Contained"
-Icon: 33.13966,-94.70546,0,1,1,"Fire Name: Morris 0673\nFire Started: 12/31/2026\nCurrent Reported Acreage: 3 Acres\nContainment: 0% Contained"
-; Active wildfire incidents plotted: 22; available perimeters plotted: 2
+Icon: 46.72788,-109.49242,0,1,1,"Fire Name: Timber Creek 270\nFire Started: 12/31/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
+; Active wildfire incidents plotted: 18; available perimeters plotted: 2
