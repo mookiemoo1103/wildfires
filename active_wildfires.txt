@@ -79,4 +79,6 @@ Icon: 34.63110,-118.15301,0,1,1,"Fire Name: LAC-476626\nFire Started: 12/31/2026
 Icon: 43.31468,-100.87926,0,1,1,"Fire Name: Iron Road\nFire Started: 12/31/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.90166,-118.18631,0,1,1,"Fire Name: LAC-476886\nFire Started: 12/31/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 46.72788,-109.49242,0,1,1,"Fire Name: Timber Creek 270\nFire Started: 12/31/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 18; available perimeters plotted: 2
+Icon: 35.50710,-94.42549,0,1,1,"Fire Name: Crawford 259\nFire Started: 12/31/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
+Icon: 34.13362,-117.93356,0,1,1,"Fire Name: LAC-477942\nFire Started: 1/1/2027\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
+; Active wildfire incidents plotted: 20; available perimeters plotted: 2
