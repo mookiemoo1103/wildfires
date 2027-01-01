@@ -7,29 +7,6 @@ Title: Active Wildfires - Last 30 Days (NIFC) with Perimeters
 RefreshSeconds: 300
 Font: 1, 12, 1, "Arial"
 IconFile: 1, 128, 128, 64, 64, "https://raw.githubusercontent.com/mookiemoo1103/wildfires/main/assets/fire_icon.png"
-; Perimeter: Red Scaffold Creek | Fire Name: Red Scaffold Creek\nPerimeter Acreage: 28 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
-Polygon:
-44.77159,-101.86312,255,0,0,89
-44.77310,-101.86847,255,0,0,89
-44.77648,-101.87759,255,0,0,89
-44.77618,-101.87440,255,0,0,89
-44.77567,-101.87190,255,0,0,89
-44.77522,-101.87111,255,0,0,89
-44.77513,-101.86969,255,0,0,89
-44.77409,-101.86675,255,0,0,89
-44.77379,-101.86656,255,0,0,89
-44.77368,-101.86705,255,0,0,89
-44.77315,-101.86723,255,0,0,89
-44.77159,-101.86312,255,0,0,89
-44.77159,-101.86311,255,0,0,89
-44.77159,-101.86312,255,0,0,89
-44.77159,-101.86311,255,0,0,89
-44.77159,-101.86311,255,0,0,89
-44.77158,-101.86311,255,0,0,89
-44.77158,-101.86311,255,0,0,89
-44.77159,-101.86311,255,0,0,89
-44.77158,-101.86311,255,0,0,89
-End:
 ; Perimeter: CAPTURE | Fire Name: CAPTURE\nPerimeter Acreage: 115 Acres\nContainment: Not reported\nSource: NIFC WFIGS current fire perimeters
 Polygon:
 36.78199,-96.70612,255,0,0,89
@@ -63,7 +40,6 @@ Polygon:
 End:
 Icon: 43.07698,-89.80163,0,1,1,"Fire Name: Holiday\nFire Started: 12/12/2026\nCurrent Reported Acreage: 11 Acres\nContainment: Not reported"
 Icon: 33.50442,-116.16683,0,1,1,"Fire Name: MTZ/BDC/631A\nFire Started: 12/23/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 44.77624,-101.87679,0,1,1,"Fire Name: Red Scaffold Creek\nFire Started: 12/26/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 36.55741,-96.09747,0,1,1,"Fire Name: MERRY\nFire Started: 12/25/2026\nCurrent Reported Acreage: 12 Acres\nContainment: Not reported"
 Icon: 34.58764,-117.27865,0,1,1,"Fire Name: MTZ/BDC/82B\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 34.80282,-115.34173,0,1,1,"Fire Name: ESSEX\nFire Started: 12/27/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
@@ -78,7 +54,5 @@ Icon: 34.64595,-118.11222,0,1,1,"Fire Name: LAC-475711\nFire Started: 12/30/2026
 Icon: 34.63110,-118.15301,0,1,1,"Fire Name: LAC-476626\nFire Started: 12/31/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.31468,-100.87926,0,1,1,"Fire Name: Iron Road\nFire Started: 12/31/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 33.90166,-118.18631,0,1,1,"Fire Name: LAC-476886\nFire Started: 12/31/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 46.72788,-109.49242,0,1,1,"Fire Name: Timber Creek 270\nFire Started: 12/31/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
-Icon: 35.50710,-94.42549,0,1,1,"Fire Name: Crawford 259\nFire Started: 12/31/2026\nCurrent Reported Acreage: 1 Acres\nContainment: Not reported"
 Icon: 34.13362,-117.93356,0,1,1,"Fire Name: LAC-477942\nFire Started: 1/1/2027\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-; Active wildfire incidents plotted: 20; available perimeters plotted: 2
+; Active wildfire incidents plotted: 17; available perimeters plotted: 1
