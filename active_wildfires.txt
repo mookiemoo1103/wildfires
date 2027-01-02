@@ -44,7 +44,6 @@ Icon: 35.34206,-95.89126,0,1,1,"Fire Name: SPRING HOLLOW\nFire Started: 12/28/20
 Icon: 43.66467,-121.56081,0,1,1,"Fire Name: 0966 SIXTH STREET\nFire Started: 12/29/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
 Icon: 36.78157,-96.70739,0,1,1,"Fire Name: CAPTURE\nFire Started: 12/28/2026\nCurrent Reported Acreage: 115 Acres\nContainment: Not reported"
 Icon: 19.71167,-156.00835,0,1,1,"Fire Name: Kona Fire\nFire Started: 12/28/2026\nCurrent Reported Acreage: 450 Acres\nContainment: 0% Contained"
-Icon: 34.71880,-118.09490,0,1,1,"Fire Name: LAC-475138\nFire Started: 12/30/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.64595,-118.11222,0,1,1,"Fire Name: LAC-475711\nFire Started: 12/30/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.63110,-118.15301,0,1,1,"Fire Name: LAC-476626\nFire Started: 12/31/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 43.31468,-100.87926,0,1,1,"Fire Name: Iron Road\nFire Started: 12/31/2026\nCurrent Reported Acreage: 0 Acres\nContainment: Not reported"
@@ -53,4 +52,4 @@ Icon: 34.13362,-117.93356,0,1,1,"Fire Name: LAC-477942\nFire Started: 1/1/2027\n
 Icon: 37.38901,-118.42301,0,1,1,"Fire Name: WEST ST  BISHOP_FIRE_DISTRICT\nFire Started: 1/1/2027\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 37.14234,-83.61181,0,1,1,"Fire Name: KYS - Rices Fork\nFire Started: 1/1/2027\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
 Icon: 37.12191,-83.91120,0,1,1,"Fire Name: KYS - Proffitt Fire\nFire Started: 1/1/2027\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
-; Active wildfire incidents plotted: 15; available perimeters plotted: 1
+; Active wildfire incidents plotted: 14; available perimeters plotted: 1
