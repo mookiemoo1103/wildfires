@@ -51,6 +51,6 @@ Icon: 43.31468,-100.87926,0,1,1,"Fire Name: Iron Road\nFire Started: 12/31/2026\
 Icon: 33.90166,-118.18631,0,1,1,"Fire Name: LAC-476886\nFire Started: 12/31/2026\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 34.13362,-117.93356,0,1,1,"Fire Name: LAC-477942\nFire Started: 1/1/2027\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
 Icon: 37.38901,-118.42301,0,1,1,"Fire Name: WEST ST  BISHOP_FIRE_DISTRICT\nFire Started: 1/1/2027\nCurrent Reported Acreage: Not reported\nContainment: Not reported"
-Icon: 37.14234,-83.61181,0,1,1,"Fire Name: RED - Rices Fork\nFire Started: 1/1/2027\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
-Icon: 37.12191,-83.91120,0,1,1,"Fire Name: RED - Proffitt Fire\nFire Started: 1/1/2027\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
+Icon: 37.14234,-83.61181,0,1,1,"Fire Name: KYS - Rices Fork\nFire Started: 1/1/2027\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
+Icon: 37.12191,-83.91120,0,1,1,"Fire Name: KYS - Proffitt Fire\nFire Started: 1/1/2027\nCurrent Reported Acreage: 25 Acres\nContainment: Not reported"
 ; Active wildfire incidents plotted: 15; available perimeters plotted: 1
